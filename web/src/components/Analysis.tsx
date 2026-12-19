@@ -75,7 +75,7 @@ export default function Analysis({ grounds, modeKey, cfg, badge, banner, above, 
           <section className="panel p-5" aria-live="polite" style={{ borderColor: style.color }}>
             <div className="flex flex-wrap items-start justify-between gap-4">
               <div className="flex items-center gap-4">
-                <div key={verdict} className="pop grid h-20 w-20 place-items-center rounded-2xl text-4xl font-black" style={{ background: `${style.color}22`, color: style.color, border: `2px solid ${style.color}` }} aria-hidden>{style.icon}</div>
+                <div key={verdict} className="pop verdict-tile grid h-20 w-20 place-items-center rounded-2xl text-4xl font-black" style={{ ['--g' as string]: style.color, background: `${style.color}22`, color: style.color, border: `2px solid ${style.color}` }} aria-hidden>{style.icon}</div>
                 <div>
                   <div className="text-3xl font-black tracking-tight" style={{ color: style.color }}>{style.label}</div>
                   <div className="muted text-sm">{style.sub}</div>

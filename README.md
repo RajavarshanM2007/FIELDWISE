@@ -79,6 +79,12 @@ npm run data:live        #   live snapshot (local / regional / distant stations)
 ```
 Edit `infra/grounds.json` to set your real ground coordinates. Deployment (AWS CDK + Amplify) is described in [docs/SUBMISSION.md](docs/SUBMISSION.md); technical detail in [docs/TECHNICAL.md](docs/TECHNICAL.md); data findings and limitations in [docs/DATA_FINDINGS.md](docs/DATA_FINDINGS.md).
 
+## Full local demo (no AWS needed)
+```bash
+npm run demo     # local API (emulating API Gateway + Lambda + DynamoDB + EventBridge) + web app
+```
+See [docs/LOCAL_DEMO.md](docs/LOCAL_DEMO.md). This is local emulation, **not** an AWS deployment.
+
 ## ⚠️ Disclaimer
 FIELDWISE compares an *estimated* PM2.5 value with a threshold you choose. **It is not medical advice and does not determine whether conditions are safe.** Its uncertainty ranges are model-based and are only as trustworthy as the validation behind them. Simulated data are clearly labelled and are not real measurements.
 

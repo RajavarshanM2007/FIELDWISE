@@ -32,8 +32,8 @@ export default function App() {
     <div className="mx-auto max-w-6xl px-4 pb-16 pt-5">
       <header className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-3">
-          <div className="grid h-10 w-10 place-items-center rounded-xl text-lg font-black" style={{ background: 'var(--accent)', color: '#042f2e' }} aria-hidden>F</div>
-          <div><h1 className="text-lg font-bold leading-tight tracking-tight">FIELDWISE <span className="muted font-medium">· Clear Air Window</span></h1>
+          <div className="logo grid h-11 w-11 place-items-center rounded-xl text-xl font-black text-white" aria-hidden>F</div>
+          <div><h1 className="text-xl font-extrabold leading-tight tracking-tight"><span className="brand">FIELDWISE</span> <span className="muted font-medium">· Clear Air Window</span></h1>
             <p className="muted text-xs">Don't just trust the air-quality number. Trust the evidence behind it.</p></div>
         </div>
         <label className="panel2 flex items-center gap-2 px-3 py-1.5 text-xs">
@@ -43,10 +43,19 @@ export default function App() {
         </label>
       </header>
 
-      <nav className="mt-4 flex gap-2 overflow-x-auto pb-1" aria-label="Data mode" role="tablist">
+      <section className="hero" aria-label="What FIELDWISE does">
+        <h2 className="text-2xl font-extrabold tracking-tight sm:text-3xl">Is the evidence good enough to <span className="brand">act on</span>?</h2>
+        <p className="muted mt-2 max-w-2xl text-sm">Most air-quality apps show a number. FIELDWISE shows whether the number deserves your trust: it decides, abstains when evidence is weak, finds the smallest change that would flip the call, and tells you which measurement to take next.</p>
+        <div className="mt-4 flex flex-wrap gap-2">
+          <span className="pill" style={{ color: 'var(--go)' }}><i />GO</span><span className="pill" style={{ color: 'var(--nogo)' }}><i />NO-GO</span><span className="pill" style={{ color: 'var(--abstain)' }}><i />ABSTAIN</span>
+          <span className="pill" style={{ color: '#38bdf8' }}>Flip analysis</span><span className="pill" style={{ color: '#c084fc' }}>Value of information</span><span className="pill" style={{ color: '#5eead4' }}>Every reading labelled live · historical · simulated</span>
+        </div>
+      </section>
+
+      <nav className="mt-5 flex gap-2 overflow-x-auto pb-1" aria-label="Data mode" role="tablist">
         {MODES.map((m) => (
           <button key={m.id} role="tab" aria-selected={mode === m.id} onClick={() => pick(m.id)} title={m.label}
-            className="panel2 shrink-0 px-3 py-2 text-left text-xs font-medium" style={mode === m.id ? { borderColor: 'var(--accent)', background: 'rgba(45,212,191,.12)' } : undefined}>
+            className={`panel2 shrink-0 px-3 py-2 text-left text-xs font-medium ${mode === m.id ? 'tab-active' : ''}`} >
             <span className="block text-[13px]">{m.label.split(' — ')[0]}</span><span className="muted block">{m.label.split(' — ')[1] ?? ''}</span>
           </button>
         ))}

@@ -19,7 +19,9 @@
     "data": "tsx scripts/data.ts all",
     "data:replay": "tsx scripts/data.ts replay",
     "data:chennai": "tsx scripts/data.ts chennai",
-    "data:live": "tsx scripts/data.ts live"
+    "data:live": "tsx scripts/data.ts live",
+    "demo": "tsx scripts/demo.ts",
+    "demo:api": "tsx scripts/local-server.ts"
   },
   "devDependencies": {
     "tsx": "^4.19.0",
