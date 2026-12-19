@@ -1,0 +1,24 @@
+[
+  {
+    "id": "VLR",
+    "name": "Vellore campus ground (placeholder coordinates)",
+    "lat": 12.9692,
+    "lon": 79.1559,
+    "radiusKm": 25,
+    "role": "primary",
+    "coordsVerified": false,
+    "historyDays": 30,
+    "note": "Placeholder coordinates, NOT a verified cricket-ground location. Replace with the real coordinates in this file."
+  },
+  {
+    "id": "CHN",
+    "name": "Chennai demo ground (city-centre placeholder)",
+    "lat": 13.06,
+    "lon": 80.25,
+    "radiusKm": 25,
+    "role": "external",
+    "coordsVerified": false,
+    "historyDays": 60,
+    "note": "Optional external demonstration/validation location in a dense CPCB/TNPCB network. Not Vellore."
+  }
+]

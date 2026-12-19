@@ -1,0 +1,215 @@
+{
+  "generatedAt": "2026-12-19T18:31:25.541Z",
+  "stations": 8,
+  "observations": 8287,
+  "provenance": "replay (real historical OpenAQ hourly readings)",
+  "suitability": {
+    "classification": "suitable",
+    "window": "recent",
+    "reasons": [
+      "8 distinct sites, 1263 aligned hours over 59.8 days; train 881 / test 382.",
+      "2 sensor(s) have fewer than 48 usable hourly records and are not counted as sites."
+    ]
+  },
+  "splitIso": "2026-12-01T15:42:00.000Z",
+  "train": {
+    "fromIso": "2026-10-20T18:30:00.000Z",
+    "toIso": "2026-12-01T15:42:00.000Z"
+  },
+  "test": {
+    "fromIso": "2026-12-01T15:42:00.000Z",
+    "toIso": "2026-12-19T14:30:00.000Z"
+  },
+  "defaultParamsOnTest": {
+    "rows": 2767,
+    "withEvidence": 2746,
+    "metrics": {
+      "n": 2746,
+      "mae": 14.04098098871195,
+      "rmse": 20.12883989543596,
+      "bias": -7.319952724910696,
+      "coverage": 0.415877640203933
+    },
+    "baselineMetrics": {
+      "n": 2746,
+      "mae": 17.635433357611046,
+      "rmse": 22.362762313951084,
+      "bias": -1.9954333576110752,
+      "coverage": null
+    },
+    "decision": {
+      "abstainRate": 0.13182811361981062,
+      "decided": 2384,
+      "engineAccuracyOnDecided": 0.8435402684563759,
+      "baselineAccuracyOnSameRows": 0.8208892617449665,
+      "baselineAccuracyAllRows": 0.7727603787327021,
+      "wrongGo": 373,
+      "wrongNoGo": 0
+    },
+    "byDistanceKm": {
+      "0-5km": {
+        "n": 1581,
+        "mae": 14.099275381418929,
+        "rmse": 21.18023019866377,
+        "bias": -7.586737340856608,
+        "coverage": 0.43137254901960786
+      },
+      "5-10km": {
+        "n": 1165,
+        "mae": 13.961870744188637,
+        "rmse": 18.60724294315912,
+        "bias": -6.957904246103405,
+        "coverage": 0.3948497854077253
+      },
+      "10-20km": {
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "bias": null,
+        "coverage": null
+      },
+      "20+km": {
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "bias": null,
+        "coverage": null
+      }
+    },
+    "byAgeMin": {
+      "0-60min": {
+        "n": 2711,
+        "mae": 14.102063274233334,
+        "rmse": 20.201639517163056,
+        "bias": -7.353147261390735,
+        "coverage": 0.4153448911840649
+      },
+      "60-180min": {
+        "n": 35,
+        "mae": 9.309721673041983,
+        "rmse": 13.33239076334582,
+        "bias": -4.7487987706993735,
+        "coverage": 0.45714285714285713
+      },
+      "180-360min": {
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "bias": null,
+        "coverage": null
+      },
+      "360+min": {
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "bias": null,
+        "coverage": null
+      }
+    }
+  },
+  "calibratedParamsOnTest": {
+    "rows": 2767,
+    "withEvidence": 2746,
+    "metrics": {
+      "n": 2746,
+      "mae": 14.349062082192706,
+      "rmse": 20.462625263400437,
+      "bias": -7.542033151528165,
+      "coverage": 0.7061179898033503
+    },
+    "baselineMetrics": {
+      "n": 2746,
+      "mae": 17.635433357611046,
+      "rmse": 22.362762313951084,
+      "bias": -1.9954333576110752,
+      "coverage": null
+    },
+    "decision": {
+      "abstainRate": 0.46904588492352517,
+      "decided": 1458,
+      "engineAccuracyOnDecided": 0.9218106995884774,
+      "baselineAccuracyOnSameRows": 0.9348422496570644,
+      "baselineAccuracyAllRows": 0.7727603787327021,
+      "wrongGo": 114,
+      "wrongNoGo": 0
+    },
+    "byDistanceKm": {
+      "0-5km": {
+        "n": 1581,
+        "mae": 14.435862209893914,
+        "rmse": 21.525433222029886,
+        "bias": -7.7908931521516145,
+        "coverage": 0.6533839342188489
+      },
+      "5-10km": {
+        "n": 1165,
+        "mae": 14.231267230780078,
+        "rmse": 18.925087564480823,
+        "bias": -7.204309837377364,
+        "coverage": 0.7776824034334764
+      },
+      "10-20km": {
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "bias": null,
+        "coverage": null
+      },
+      "20+km": {
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "bias": null,
+        "coverage": null
+      }
+    },
+    "byAgeMin": {
+      "0-60min": {
+        "n": 2711,
+        "mae": 14.412487255734547,
+        "rmse": 20.536764945664174,
+        "bias": -7.574292813472897,
+        "coverage": 0.7049059387679822
+      },
+      "60-180min": {
+        "n": 35,
+        "mae": 9.436329354422785,
+        "rmse": 13.537871623896965,
+        "bias": -5.043291907751622,
+        "coverage": 0.8
+      },
+      "180-360min": {
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "bias": null,
+        "coverage": null
+      },
+      "360+min": {
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "bias": null,
+        "coverage": null
+      }
+    }
+  },
+  "calibratedParams": {
+    "relErr": {
+      "reference": 0.2,
+      "low-cost": 0.5,
+      "unknown": 0.6
+    },
+    "spaceRel": 0.2,
+    "timeRel": 0.3,
+    "floor": 2
+  },
+  "calibratedHeterogeneity": "additive",
+  "gridPointsTried": 200,
+  "notes": [
+    "Leave-one-station-out: each station is hidden and predicted from the others using only readings at or before the target time.",
+    "Truth is another sensor reading, so errors include that sensor's noise.",
+    "These metrics describe estimate error against a held-out sensor. They do not establish health or safety outcomes.",
+    "Distance bins use the nearest USED station; age bins use the freshest USED observation."
+  ]
+}

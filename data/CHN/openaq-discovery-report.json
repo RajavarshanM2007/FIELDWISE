@@ -1,0 +1,2992 @@
+{
+  "generatedAtUtc": "2026-12-19T18:37:53.906Z",
+  "config": {
+    "grounds": [
+      {
+        "id": "CHN",
+        "name": "Chennai demo ground (city-centre placeholder)",
+        "lat": 13.06,
+        "lon": 80.25
+      }
+    ],
+    "radiiKm": [
+      1,
+      5,
+      10,
+      25
+    ],
+    "extraLocationIds": [],
+    "historyDays": 60,
+    "thresholds": {
+      "liveHours": 3,
+      "recentHours": 24,
+      "weekHours": 168,
+      "monthHours": 720,
+      "minHoursPerSite": 48,
+      "siteClusterKm": 0.5,
+      "gapHours": 3,
+      "suitable": {
+        "sites": 3,
+        "alignedHours": 168,
+        "trainAligned": 72,
+        "testAligned": 48
+      },
+      "partial": {
+        "sites": 3,
+        "alignedHours": 48,
+        "testAligned": 12
+      }
+    }
+  },
+  "locationsDiscovered": 15,
+  "locationsWithoutPm25": [],
+  "locationsSkippedNoCoordinates": [],
+  "sensors": [
+    {
+      "key": "openaq:2461",
+      "locationId": 2461,
+      "locationName": "US Diplomatic Post: Chennai",
+      "sensorId": 4725,
+      "parameter": "pm25",
+      "units": "µg/m³",
+      "lat": 13.052371,
+      "lon": 80.251932,
+      "provider": "StateAir Chennai",
+      "owner": "Unknown Governmental Organization",
+      "country": "India",
+      "timezone": "Asia/Kolkata",
+      "isMonitor": true,
+      "isMobile": false,
+      "instruments": [
+        "Government Monitor"
+      ],
+      "instrumentClass": "reference",
+      "classBasis": "OpenAQ isMonitor=true (reference-grade per OpenAQ)",
+      "otherSensors": [],
+      "distancesKm": {
+        "CHN": 0.8737398887614106
+      },
+      "nearestGroundId": "CHN",
+      "nearestKm": 0.8737398887614106,
+      "foundWithinKm": {
+        "CHN": 1
+      },
+      "explicitlyInspected": false,
+      "inRange": true,
+      "datetimeFirstUtc": "2016-01-30T00:30:00Z",
+      "datetimeLastUtc": "2016-11-09T16:30:00Z",
+      "latest": {
+        "value": 73.4,
+        "units": "µg/m³",
+        "obsUtc": "2016-11-09T16:30:00.000Z",
+        "obsIst": "2016-11-09 22:00:00 IST",
+        "ageHours": 88610.13164055556,
+        "problem": null,
+        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+      },
+      "has24h": false,
+      "has7d": false,
+      "has30d": false,
+      "status": "dormant",
+      "nativeCadenceMin": null,
+      "windows": [
+        {
+          "label": "recent",
+          "fromUtc": "2026-10-20T18:37:53.906Z",
+          "toUtc": "2026-12-19T18:37:53.906Z",
+          "records": 0,
+          "uniqueHours": 0,
+          "completeness": null,
+          "firstUtc": null,
+          "lastUtc": null,
+          "medianGapMin": null,
+          "gapCount": 0,
+          "longestGapHours": 0,
+          "gaps": [],
+          "duplicatesDropped": 0,
+          "conflictingDuplicates": 0,
+          "invalidTimestamps": 0,
+          "invalidValues": 0,
+          "unitMismatch": false,
+          "truncated": false,
+          "pages": 0,
+          "fetchError": null,
+          "skipped": "sensor has no data in this window (by its first/last dates)",
+          "qc": null,
+          "chunks": [],
+          "failedChunks": 0
+        }
+      ],
+      "validationEligible": false,
+      "ineligibleReason": "sensor has no data in this window (by its first/last dates)",
+      "notes": []
+    },
+    {
+      "key": "openaq:8558",
+      "locationId": 8558,
+      "locationName": "Chennai",
+      "sensorId": 5077812,
+      "parameter": "pm25",
+      "units": "µg/m³",
+      "lat": 13.08784,
+      "lon": 80.278475,
+      "provider": "AirNow",
+      "owner": "Unknown Governmental Organization",
+      "country": "India",
+      "timezone": "Asia/Kolkata",
+      "isMonitor": true,
+      "isMobile": false,
+      "instruments": [
+        "Government Monitor"
+      ],
+      "instrumentClass": "reference",
+      "classBasis": "OpenAQ isMonitor=true (reference-grade per OpenAQ)",
+      "otherSensors": [],
+      "distancesKm": {
+        "CHN": 4.369841069516169
+      },
+      "nearestGroundId": "CHN",
+      "nearestKm": 4.369841069516169,
+      "foundWithinKm": {
+        "CHN": 5
+      },
+      "explicitlyInspected": false,
+      "inRange": true,
+      "datetimeFirstUtc": "2022-10-03T20:00:00Z",
+      "datetimeLastUtc": "2026-12-05T19:30:00Z",
+      "latest": {
+        "value": 43,
+        "units": "µg/m³",
+        "obsUtc": "2026-12-05T19:30:00.000Z",
+        "obsIst": "2026-12-06 01:00:00 IST",
+        "ageHours": 335.1316405555556,
+        "problem": null,
+        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+      },
+      "has24h": false,
+      "has7d": false,
+      "has30d": true,
+      "status": "last-30d",
+      "nativeCadenceMin": null,
+      "windows": [
+        {
+          "label": "recent",
+          "fromUtc": "2026-10-20T18:37:53.906Z",
+          "toUtc": "2026-12-19T18:37:53.906Z",
+          "records": 277,
+          "uniqueHours": 277,
+          "completeness": 0.192,
+          "firstUtc": "2026-11-13T06:30:00.000Z",
+          "lastUtc": "2026-12-05T19:30:00.000Z",
+          "medianGapMin": 60,
+          "gapCount": 7,
+          "longestGapHours": 137,
+          "gaps": [
+            {
+              "fromUtc": "2026-11-20T18:30:00.000Z",
+              "toUtc": "2026-11-21T09:30:00.000Z",
+              "hours": 15
+            },
+            {
+              "fromUtc": "2026-11-21T21:30:00.000Z",
+              "toUtc": "2026-11-22T11:30:00.000Z",
+              "hours": 14
+            },
+            {
+              "fromUtc": "2026-11-22T19:30:00.000Z",
+              "toUtc": "2026-11-24T04:30:00.000Z",
+              "hours": 33
+            },
+            {
+              "fromUtc": "2026-11-24T19:30:00.000Z",
+              "toUtc": "2026-11-25T11:30:00.000Z",
+              "hours": 16
+            },
+            {
+              "fromUtc": "2026-11-25T19:30:00.000Z",
+              "toUtc": "2026-11-27T06:30:00.000Z",
+              "hours": 35
+            },
+            {
+              "fromUtc": "2026-11-27T17:30:00.000Z",
+              "toUtc": "2026-12-03T10:30:00.000Z",
+              "hours": 137
+            },
+            {
+              "fromUtc": "2026-12-04T19:30:00.000Z",
+              "toUtc": "2026-12-05T12:30:00.000Z",
+              "hours": 17
+            }
+          ],
+          "duplicatesDropped": 0,
+          "conflictingDuplicates": 0,
+          "invalidTimestamps": 0,
+          "invalidValues": 0,
+          "unitMismatch": false,
+          "truncated": false,
+          "pages": 2,
+          "fetchError": null,
+          "skipped": null,
+          "qc": {
+            "policy": "standard",
+            "input": 277,
+            "staggeredDropped": 0,
+            "excluded": 0,
+            "retained": 277,
+            "flaggedRetained": 0,
+            "excludedBy": {},
+            "flagged": {}
+          },
+          "chunks": [
+            {
+              "fromUtc": "2026-10-20T18:08:03.872Z",
+              "toUtc": "2026-11-19T18:08:03.872Z",
+              "records": 154,
+              "pages": 1,
+              "truncated": false,
+              "splitFrom": false,
+              "error": null
+            },
+            {
+              "fromUtc": "2026-11-19T17:08:03.872Z",
+              "toUtc": "2026-12-19T18:08:03.872Z",
+              "records": 123,
+              "pages": 1,
+              "truncated": false,
+              "splitFrom": false,
+              "error": null
+            }
+          ],
+          "failedChunks": 0,
+          "units": "µg/m³"
+        }
+      ],
+      "validationEligible": true,
+      "ineligibleReason": null,
+      "notes": []
+    },
+    {
+      "key": "openaq:11581",
+      "locationId": 11581,
+      "locationName": "Arumbakkam, Chennai - TNPCB",
+      "sensorId": 12236274,
+      "parameter": "pm25",
+      "units": "µg/m³",
+      "lat": 13.0664,
+      "lon": 80.2112,
+      "provider": "CPCB",
+      "owner": "Tamil Nadu Pollution Control Board",
+      "country": "India",
+      "timezone": "Asia/Kolkata",
+      "isMonitor": true,
+      "isMobile": false,
+      "instruments": [
+        "Government Monitor"
+      ],
+      "instrumentClass": "reference",
+      "classBasis": "OpenAQ isMonitor=true (reference-grade per OpenAQ)",
+      "otherSensors": [
+        {
+          "parameter": "no",
+          "sensorId": 12236271,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no2",
+          "sensorId": 12236272,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "nox",
+          "sensorId": 14340986,
+          "units": "ppb"
+        },
+        {
+          "parameter": "pm10",
+          "sensorId": 12236273,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "relativehumidity",
+          "sensorId": 12236275,
+          "units": "%"
+        },
+        {
+          "parameter": "so2",
+          "sensorId": 12236276,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "temperature",
+          "sensorId": 12236277,
+          "units": "c"
+        },
+        {
+          "parameter": "wind_direction",
+          "sensorId": 14340987,
+          "units": "deg"
+        },
+        {
+          "parameter": "wind_speed",
+          "sensorId": 14340988,
+          "units": "m/s"
+        }
+      ],
+      "distancesKm": {
+        "CHN": 4.262545100611516
+      },
+      "nearestGroundId": "CHN",
+      "nearestKm": 4.262545100611516,
+      "foundWithinKm": {
+        "CHN": 5
+      },
+      "explicitlyInspected": false,
+      "inRange": true,
+      "datetimeFirstUtc": "2020-11-08T12:00:00Z",
+      "datetimeLastUtc": "2026-12-19T16:15:00Z",
+      "latest": {
+        "value": 71,
+        "units": "µg/m³",
+        "obsUtc": "2026-12-19T17:15:00.000Z",
+        "obsIst": "2026-12-19 22:45:00 IST",
+        "ageHours": 1.3816405555555555,
+        "problem": null,
+        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+      },
+      "has24h": true,
+      "has7d": true,
+      "has30d": true,
+      "status": "live",
+      "nativeCadenceMin": 15,
+      "windows": [
+        {
+          "label": "recent",
+          "fromUtc": "2026-10-20T18:37:53.906Z",
+          "toUtc": "2026-12-19T18:37:53.906Z",
+          "records": 1255,
+          "uniqueHours": 1255,
+          "completeness": 0.872,
+          "firstUtc": "2026-10-20T18:30:00.000Z",
+          "lastUtc": "2026-12-19T14:30:00.000Z",
+          "medianGapMin": 60,
+          "gapCount": 9,
+          "longestGapHours": 84,
+          "gaps": [
+            {
+              "fromUtc": "2026-10-23T15:30:00.000Z",
+              "toUtc": "2026-10-27T03:30:00.000Z",
+              "hours": 84
+            },
+            {
+              "fromUtc": "2026-11-03T07:30:00.000Z",
+              "toUtc": "2026-11-04T03:30:00.000Z",
+              "hours": 20
+            },
+            {
+              "fromUtc": "2026-11-28T02:30:00.000Z",
+              "toUtc": "2026-11-28T09:30:00.000Z",
+              "hours": 7
+            },
+            {
+              "fromUtc": "2026-11-28T11:30:00.000Z",
+              "toUtc": "2026-11-28T17:30:00.000Z",
+              "hours": 6
+            },
+            {
+              "fromUtc": "2026-11-30T13:30:00.000Z",
+              "toUtc": "2026-11-30T20:30:00.000Z",
+              "hours": 7
+            },
+            {
+              "fromUtc": "2026-12-03T15:30:00.000Z",
+              "toUtc": "2026-12-03T19:30:00.000Z",
+              "hours": 4
+            },
+            {
+              "fromUtc": "2026-12-05T17:30:00.000Z",
+              "toUtc": "2026-12-06T14:30:00.000Z",
+              "hours": 21
+            },
+            {
+              "fromUtc": "2026-12-10T18:30:00.000Z",
+              "toUtc": "2026-12-11T01:30:00.000Z",
+              "hours": 7
+            },
+            {
+              "fromUtc": "2026-12-13T17:30:00.000Z",
+              "toUtc": "2026-12-14T05:30:00.000Z",
+              "hours": 12
+            }
+          ],
+          "duplicatesDropped": 0,
+          "conflictingDuplicates": 0,
+          "invalidTimestamps": 0,
+          "invalidValues": 0,
+          "unitMismatch": false,
+          "truncated": false,
+          "pages": 2,
+          "fetchError": null,
+          "skipped": null,
+          "qc": {
+            "policy": "standard",
+            "input": 1255,
+            "staggeredDropped": 0,
+            "excluded": 15,
+            "retained": 1240,
+            "flaggedRetained": 0,
+            "excludedBy": {
+              "low_coverage": 13,
+              "isolated_spike": 2
+            },
+            "flagged": {
+              "low_coverage": 13,
+              "high_value": 2,
+              "isolated_spike": 2
+            }
+          },
+          "chunks": [
+            {
+              "fromUtc": "2026-10-20T18:08:03.872Z",
+              "toUtc": "2026-11-19T18:08:03.872Z",
+              "records": 614,
+              "pages": 1,
+              "truncated": false,
+              "splitFrom": false,
+              "error": null
+            },
+            {
+              "fromUtc": "2026-11-19T17:08:03.872Z",
+              "toUtc": "2026-12-19T18:08:03.872Z",
+              "records": 641,
+              "pages": 1,
+              "truncated": false,
+              "splitFrom": false,
+              "error": null
+            }
+          ],
+          "failedChunks": 0,
+          "units": "µg/m³"
+        }
+      ],
+      "validationEligible": true,
+      "ineligibleReason": null,
+      "notes": []
+    },
+    {
+      "key": "openaq:6552399",
+      "locationId": 6552399,
+      "locationName": "Ant Gradient",
+      "sensorId": 17771317,
+      "parameter": "pm25",
+      "units": "µg/m³",
+      "lat": 13.0290333,
+      "lon": 80.2585626,
+      "provider": "AirGradient",
+      "owner": "AirGradient",
+      "country": "India",
+      "timezone": "Asia/Kolkata",
+      "isMonitor": false,
+      "isMobile": false,
+      "instruments": [
+        "Unknown AirGradient Sensor"
+      ],
+      "instrumentClass": "low-cost",
+      "classBasis": "OpenAQ isMonitor=false (not a reference monitor per OpenAQ; low-cost/other)",
+      "otherSensors": [
+        {
+          "parameter": "pm1",
+          "sensorId": 17771316,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "relativehumidity",
+          "sensorId": 17771318,
+          "units": "%"
+        },
+        {
+          "parameter": "temperature",
+          "sensorId": 17771319,
+          "units": "c"
+        },
+        {
+          "parameter": "um003",
+          "sensorId": 17771320,
+          "units": "particles/cm³"
+        }
+      ],
+      "distancesKm": {
+        "CHN": 3.566086204220969
+      },
+      "nearestGroundId": "CHN",
+      "nearestKm": 3.566086204220969,
+      "foundWithinKm": {
+        "CHN": 5
+      },
+      "explicitlyInspected": false,
+      "inRange": true,
+      "datetimeFirstUtc": "2026-12-08T15:00:00Z",
+      "datetimeLastUtc": "2026-12-08T15:00:00Z",
+      "latest": {
+        "value": 116.5,
+        "units": "µg/m³",
+        "obsUtc": "2026-12-08T15:00:00.000Z",
+        "obsIst": "2026-12-08 20:30:00 IST",
+        "ageHours": 267.6316405555556,
+        "problem": null,
+        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+      },
+      "has24h": false,
+      "has7d": false,
+      "has30d": true,
+      "status": "last-30d",
+      "nativeCadenceMin": null,
+      "windows": [
+        {
+          "label": "recent",
+          "fromUtc": "2026-10-20T18:37:53.906Z",
+          "toUtc": "2026-12-19T18:37:53.906Z",
+          "records": 1,
+          "uniqueHours": 1,
+          "completeness": 0.001,
+          "firstUtc": "2026-12-08T15:30:00.000Z",
+          "lastUtc": "2026-12-08T15:30:00.000Z",
+          "medianGapMin": null,
+          "gapCount": 0,
+          "longestGapHours": 0,
+          "gaps": [],
+          "duplicatesDropped": 0,
+          "conflictingDuplicates": 0,
+          "invalidTimestamps": 0,
+          "invalidValues": 0,
+          "unitMismatch": false,
+          "truncated": false,
+          "pages": 2,
+          "fetchError": null,
+          "skipped": "only 1 usable hourly record(s) (< 48) — not used as a site",
+          "qc": {
+            "policy": "standard",
+            "input": 1,
+            "staggeredDropped": 0,
+            "excluded": 0,
+            "retained": 1,
+            "flaggedRetained": 0,
+            "excludedBy": {},
+            "flagged": {}
+          },
+          "chunks": [
+            {
+              "fromUtc": "2026-10-20T18:08:03.872Z",
+              "toUtc": "2026-11-19T18:08:03.872Z",
+              "records": 0,
+              "pages": 1,
+              "truncated": false,
+              "splitFrom": false,
+              "error": null
+            },
+            {
+              "fromUtc": "2026-11-19T17:08:03.872Z",
+              "toUtc": "2026-12-19T18:08:03.872Z",
+              "records": 1,
+              "pages": 1,
+              "truncated": false,
+              "splitFrom": false,
+              "error": null
+            }
+          ],
+          "failedChunks": 0,
+          "units": "µg/m³"
+        }
+      ],
+      "validationEligible": false,
+      "ineligibleReason": "only 1 usable hourly record(s) (< 48) — not used as a site",
+      "notes": []
+    },
+    {
+      "key": "openaq:378",
+      "locationId": 378,
+      "locationName": "Alandur Bus Depot",
+      "sensorId": 14304,
+      "parameter": "pm25",
+      "units": "µg/m³",
+      "lat": 12.99711389,
+      "lon": 80.19151667,
+      "provider": "CPCB",
+      "owner": "Unknown Governmental Organization",
+      "country": "India",
+      "timezone": "Asia/Kolkata",
+      "isMonitor": true,
+      "isMobile": false,
+      "instruments": [
+        "Government Monitor"
+      ],
+      "instrumentClass": "reference",
+      "classBasis": "OpenAQ isMonitor=true (reference-grade per OpenAQ)",
+      "otherSensors": [
+        {
+          "parameter": "co",
+          "sensorId": 661,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no2",
+          "sensorId": 5374,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "o3",
+          "sensorId": 5352,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "so2",
+          "sensorId": 14305,
+          "units": "µg/m³"
+        }
+      ],
+      "distancesKm": {
+        "CHN": 9.435960330127129
+      },
+      "nearestGroundId": "CHN",
+      "nearestKm": 9.435960330127129,
+      "foundWithinKm": {
+        "CHN": 10
+      },
+      "explicitlyInspected": false,
+      "inRange": true,
+      "datetimeFirstUtc": "2017-02-18T20:45:00Z",
+      "datetimeLastUtc": "2018-02-22T03:45:00Z",
+      "latest": {
+        "value": 111.73,
+        "units": "µg/m³",
+        "obsUtc": "2018-02-22T03:45:00.000Z",
+        "obsIst": "2018-02-22 09:15:00 IST",
+        "ageHours": 77342.88164055556,
+        "problem": null,
+        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+      },
+      "has24h": false,
+      "has7d": false,
+      "has30d": false,
+      "status": "dormant",
+      "nativeCadenceMin": null,
+      "windows": [
+        {
+          "label": "recent",
+          "fromUtc": "2026-10-20T18:37:53.906Z",
+          "toUtc": "2026-12-19T18:37:53.906Z",
+          "records": 0,
+          "uniqueHours": 0,
+          "completeness": null,
+          "firstUtc": null,
+          "lastUtc": null,
+          "medianGapMin": null,
+          "gapCount": 0,
+          "longestGapHours": 0,
+          "gaps": [],
+          "duplicatesDropped": 0,
+          "conflictingDuplicates": 0,
+          "invalidTimestamps": 0,
+          "invalidValues": 0,
+          "unitMismatch": false,
+          "truncated": false,
+          "pages": 0,
+          "fetchError": null,
+          "skipped": "sensor has no data in this window (by its first/last dates)",
+          "qc": null,
+          "chunks": [],
+          "failedChunks": 0
+        }
+      ],
+      "validationEligible": false,
+      "ineligibleReason": "sensor has no data in this window (by its first/last dates)",
+      "notes": []
+    },
+    {
+      "key": "openaq:2549",
+      "locationId": 2549,
+      "locationName": "IIT",
+      "sensorId": 14320,
+      "parameter": "pm25",
+      "units": "µg/m³",
+      "lat": 12.992513890000001,
+      "lon": 80.23744722,
+      "provider": "CPCB",
+      "owner": "Unknown Governmental Organization",
+      "country": "India",
+      "timezone": "Asia/Kolkata",
+      "isMonitor": true,
+      "isMobile": false,
+      "instruments": [
+        "Government Monitor"
+      ],
+      "instrumentClass": "reference",
+      "classBasis": "OpenAQ isMonitor=true (reference-grade per OpenAQ)",
+      "otherSensors": [
+        {
+          "parameter": "co",
+          "sensorId": 5141,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no2",
+          "sensorId": 5142,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "o3",
+          "sensorId": 5144,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "so2",
+          "sensorId": 14313,
+          "units": "µg/m³"
+        }
+      ],
+      "distancesKm": {
+        "CHN": 7.626346818420767
+      },
+      "nearestGroundId": "CHN",
+      "nearestKm": 7.626346818420767,
+      "foundWithinKm": {
+        "CHN": 10
+      },
+      "explicitlyInspected": false,
+      "inRange": true,
+      "datetimeFirstUtc": "2017-02-18T18:30:00Z",
+      "datetimeLastUtc": "2018-02-22T03:45:00Z",
+      "latest": {
+        "value": 70,
+        "units": "µg/m³",
+        "obsUtc": "2018-02-22T03:45:00.000Z",
+        "obsIst": "2018-02-22 09:15:00 IST",
+        "ageHours": 77342.88164055556,
+        "problem": null,
+        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+      },
+      "has24h": false,
+      "has7d": false,
+      "has30d": false,
+      "status": "dormant",
+      "nativeCadenceMin": null,
+      "windows": [
+        {
+          "label": "recent",
+          "fromUtc": "2026-10-20T18:37:53.906Z",
+          "toUtc": "2026-12-19T18:37:53.906Z",
+          "records": 0,
+          "uniqueHours": 0,
+          "completeness": null,
+          "firstUtc": null,
+          "lastUtc": null,
+          "medianGapMin": null,
+          "gapCount": 0,
+          "longestGapHours": 0,
+          "gaps": [],
+          "duplicatesDropped": 0,
+          "conflictingDuplicates": 0,
+          "invalidTimestamps": 0,
+          "invalidValues": 0,
+          "unitMismatch": false,
+          "truncated": false,
+          "pages": 0,
+          "fetchError": null,
+          "skipped": "sensor has no data in this window (by its first/last dates)",
+          "qc": null,
+          "chunks": [],
+          "failedChunks": 0
+        }
+      ],
+      "validationEligible": false,
+      "ineligibleReason": "sensor has no data in this window (by its first/last dates)",
+      "notes": []
+    },
+    {
+      "key": "openaq:5655",
+      "locationId": 5655,
+      "locationName": "Velachery Res. Area, Chennai - CPCB",
+      "sensorId": 12235531,
+      "parameter": "pm25",
+      "units": "µg/m³",
+      "lat": 13.0052189,
+      "lon": 80.2398125,
+      "provider": "CPCB",
+      "owner": "Central Pollution Control Board",
+      "country": "India",
+      "timezone": "Asia/Kolkata",
+      "isMonitor": true,
+      "isMobile": false,
+      "instruments": [
+        "Government Monitor"
+      ],
+      "instrumentClass": "reference",
+      "classBasis": "OpenAQ isMonitor=true (reference-grade per OpenAQ)",
+      "otherSensors": [
+        {
+          "parameter": "co",
+          "sensorId": 12235526,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no",
+          "sensorId": 12235527,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no2",
+          "sensorId": 12235528,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "nox",
+          "sensorId": 14340852,
+          "units": "ppb"
+        },
+        {
+          "parameter": "o3",
+          "sensorId": 12235529,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "pm10",
+          "sensorId": 12235530,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "relativehumidity",
+          "sensorId": 12235532,
+          "units": "%"
+        },
+        {
+          "parameter": "so2",
+          "sensorId": 12235533,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "temperature",
+          "sensorId": 12235534,
+          "units": "c"
+        },
+        {
+          "parameter": "wind_direction",
+          "sensorId": 14340853,
+          "units": "deg"
+        },
+        {
+          "parameter": "wind_speed",
+          "sensorId": 14340854,
+          "units": "m/s"
+        }
+      ],
+      "distancesKm": {
+        "CHN": 6.190557084551741
+      },
+      "nearestGroundId": "CHN",
+      "nearestKm": 6.190557084551741,
+      "foundWithinKm": {
+        "CHN": 10
+      },
+      "explicitlyInspected": false,
+      "inRange": true,
+      "datetimeFirstUtc": "2018-03-09T05:30:00Z",
+      "datetimeLastUtc": "2026-12-19T16:30:00Z",
+      "latest": {
+        "value": 37.82,
+        "units": "µg/m³",
+        "obsUtc": "2026-12-19T17:30:00.000Z",
+        "obsIst": "2026-12-19 23:00:00 IST",
+        "ageHours": 1.1316405555555555,
+        "problem": null,
+        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+      },
+      "has24h": true,
+      "has7d": true,
+      "has30d": true,
+      "status": "live",
+      "nativeCadenceMin": 15,
+      "windows": [
+        {
+          "label": "recent",
+          "fromUtc": "2026-10-20T18:37:53.906Z",
+          "toUtc": "2026-12-19T18:37:53.906Z",
+          "records": 938,
+          "uniqueHours": 938,
+          "completeness": 0.651,
+          "firstUtc": "2026-10-20T18:30:00.000Z",
+          "lastUtc": "2026-12-19T14:30:00.000Z",
+          "medianGapMin": 60,
+          "gapCount": 17,
+          "longestGapHours": 183,
+          "gaps": [
+            {
+              "fromUtc": "2026-10-23T05:30:00.000Z",
+              "toUtc": "2026-10-23T09:30:00.000Z",
+              "hours": 4
+            },
+            {
+              "fromUtc": "2026-10-23T15:30:00.000Z",
+              "toUtc": "2026-10-27T04:30:00.000Z",
+              "hours": 85
+            },
+            {
+              "fromUtc": "2026-10-27T13:30:00.000Z",
+              "toUtc": "2026-10-29T09:30:00.000Z",
+              "hours": 44
+            },
+            {
+              "fromUtc": "2026-10-30T12:30:00.000Z",
+              "toUtc": "2026-10-31T04:30:00.000Z",
+              "hours": 16
+            },
+            {
+              "fromUtc": "2026-10-31T06:30:00.000Z",
+              "toUtc": "2026-11-01T06:30:00.000Z",
+              "hours": 24
+            },
+            {
+              "fromUtc": "2026-11-01T09:30:00.000Z",
+              "toUtc": "2026-11-02T04:30:00.000Z",
+              "hours": 19
+            },
+            {
+              "fromUtc": "2026-11-02T10:30:00.000Z",
+              "toUtc": "2026-11-04T03:30:00.000Z",
+              "hours": 41
+            },
+            {
+              "fromUtc": "2026-11-08T01:30:00.000Z",
+              "toUtc": "2026-11-08T13:30:00.000Z",
+              "hours": 12
+            },
+            {
+              "fromUtc": "2026-11-11T21:30:00.000Z",
+              "toUtc": "2026-11-12T06:30:00.000Z",
+              "hours": 9
+            },
+            {
+              "fromUtc": "2026-11-17T00:30:00.000Z",
+              "toUtc": "2026-11-17T05:30:00.000Z",
+              "hours": 5
+            }
+          ],
+          "duplicatesDropped": 0,
+          "conflictingDuplicates": 0,
+          "invalidTimestamps": 0,
+          "invalidValues": 0,
+          "unitMismatch": false,
+          "truncated": false,
+          "pages": 2,
+          "fetchError": null,
+          "skipped": null,
+          "qc": {
+            "policy": "standard",
+            "input": 938,
+            "staggeredDropped": 0,
+            "excluded": 11,
+            "retained": 927,
+            "flaggedRetained": 560,
+            "excludedBy": {
+              "low_coverage": 11
+            },
+            "flagged": {
+              "stuck_value": 564,
+              "low_coverage": 11
+            }
+          },
+          "chunks": [
+            {
+              "fromUtc": "2026-10-20T18:08:03.872Z",
+              "toUtc": "2026-11-19T18:08:03.872Z",
+              "records": 440,
+              "pages": 1,
+              "truncated": false,
+              "splitFrom": false,
+              "error": null
+            },
+            {
+              "fromUtc": "2026-11-19T17:08:03.872Z",
+              "toUtc": "2026-12-19T18:08:03.872Z",
+              "records": 498,
+              "pages": 1,
+              "truncated": false,
+              "splitFrom": false,
+              "error": null
+            }
+          ],
+          "failedChunks": 0,
+          "units": "µg/m³"
+        }
+      ],
+      "validationEligible": true,
+      "ineligibleReason": null,
+      "notes": []
+    },
+    {
+      "key": "openaq:11578",
+      "locationId": 11578,
+      "locationName": "Royapuram, Chennai - TNPCB",
+      "sensorId": 12236299,
+      "parameter": "pm25",
+      "units": "µg/m³",
+      "lat": 13.1036,
+      "lon": 80.2909,
+      "provider": "CPCB",
+      "owner": "Tamil Nadu Pollution Control Board",
+      "country": "India",
+      "timezone": "Asia/Kolkata",
+      "isMonitor": true,
+      "isMobile": false,
+      "instruments": [
+        "Government Monitor"
+      ],
+      "instrumentClass": "reference",
+      "classBasis": "OpenAQ isMonitor=true (reference-grade per OpenAQ)",
+      "otherSensors": [
+        {
+          "parameter": "co",
+          "sensorId": 12236294,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no",
+          "sensorId": 12236295,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no2",
+          "sensorId": 12236296,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "nox",
+          "sensorId": 14340995,
+          "units": "ppb"
+        },
+        {
+          "parameter": "o3",
+          "sensorId": 12236297,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "pm10",
+          "sensorId": 12236298,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "relativehumidity",
+          "sensorId": 12236300,
+          "units": "%"
+        },
+        {
+          "parameter": "so2",
+          "sensorId": 12236301,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "temperature",
+          "sensorId": 12236302,
+          "units": "c"
+        },
+        {
+          "parameter": "wind_direction",
+          "sensorId": 14340996,
+          "units": "deg"
+        },
+        {
+          "parameter": "wind_speed",
+          "sensorId": 14340997,
+          "units": "m/s"
+        }
+      ],
+      "distancesKm": {
+        "CHN": 6.567169337075706
+      },
+      "nearestGroundId": "CHN",
+      "nearestKm": 6.567169337075706,
+      "foundWithinKm": {
+        "CHN": 10
+      },
+      "explicitlyInspected": false,
+      "inRange": true,
+      "datetimeFirstUtc": "2020-11-08T14:00:00Z",
+      "datetimeLastUtc": "2026-12-19T16:30:00Z",
+      "latest": {
+        "value": 49.6,
+        "units": "µg/m³",
+        "obsUtc": "2026-12-19T17:30:00.000Z",
+        "obsIst": "2026-12-19 23:00:00 IST",
+        "ageHours": 1.1316405555555555,
+        "problem": null,
+        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+      },
+      "has24h": true,
+      "has7d": true,
+      "has30d": true,
+      "status": "live",
+      "nativeCadenceMin": 15,
+      "windows": [
+        {
+          "label": "recent",
+          "fromUtc": "2026-10-20T18:37:53.906Z",
+          "toUtc": "2026-12-19T18:37:53.906Z",
+          "records": 1209,
+          "uniqueHours": 1209,
+          "completeness": 0.84,
+          "firstUtc": "2026-10-20T18:30:00.000Z",
+          "lastUtc": "2026-12-19T14:30:00.000Z",
+          "medianGapMin": 60,
+          "gapCount": 14,
+          "longestGapHours": 84,
+          "gaps": [
+            {
+              "fromUtc": "2026-10-23T15:30:00.000Z",
+              "toUtc": "2026-10-27T03:30:00.000Z",
+              "hours": 84
+            },
+            {
+              "fromUtc": "2026-11-03T07:30:00.000Z",
+              "toUtc": "2026-11-04T03:30:00.000Z",
+              "hours": 20
+            },
+            {
+              "fromUtc": "2026-11-10T23:30:00.000Z",
+              "toUtc": "2026-11-11T05:30:00.000Z",
+              "hours": 6
+            },
+            {
+              "fromUtc": "2026-11-16T17:30:00.000Z",
+              "toUtc": "2026-11-17T04:30:00.000Z",
+              "hours": 11
+            },
+            {
+              "fromUtc": "2026-11-17T15:30:00.000Z",
+              "toUtc": "2026-11-18T05:30:00.000Z",
+              "hours": 14
+            },
+            {
+              "fromUtc": "2026-11-18T20:30:00.000Z",
+              "toUtc": "2026-11-19T05:30:00.000Z",
+              "hours": 9
+            },
+            {
+              "fromUtc": "2026-11-19T18:30:00.000Z",
+              "toUtc": "2026-11-20T04:30:00.000Z",
+              "hours": 10
+            },
+            {
+              "fromUtc": "2026-11-20T21:30:00.000Z",
+              "toUtc": "2026-11-21T03:30:00.000Z",
+              "hours": 6
+            },
+            {
+              "fromUtc": "2026-11-26T13:30:00.000Z",
+              "toUtc": "2026-11-26T17:30:00.000Z",
+              "hours": 4
+            },
+            {
+              "fromUtc": "2026-11-28T04:30:00.000Z",
+              "toUtc": "2026-11-28T09:30:00.000Z",
+              "hours": 5
+            }
+          ],
+          "duplicatesDropped": 0,
+          "conflictingDuplicates": 0,
+          "invalidTimestamps": 0,
+          "invalidValues": 0,
+          "unitMismatch": false,
+          "truncated": false,
+          "pages": 2,
+          "fetchError": null,
+          "skipped": null,
+          "qc": {
+            "policy": "standard",
+            "input": 1209,
+            "staggeredDropped": 0,
+            "excluded": 38,
+            "retained": 1171,
+            "flaggedRetained": 0,
+            "excludedBy": {
+              "low_coverage": 38
+            },
+            "flagged": {
+              "low_coverage": 38
+            }
+          },
+          "chunks": [
+            {
+              "fromUtc": "2026-10-20T18:08:03.872Z",
+              "toUtc": "2026-11-19T18:08:03.872Z",
+              "records": 573,
+              "pages": 1,
+              "truncated": false,
+              "splitFrom": false,
+              "error": null
+            },
+            {
+              "fromUtc": "2026-11-19T17:08:03.872Z",
+              "toUtc": "2026-12-19T18:08:03.872Z",
+              "records": 636,
+              "pages": 1,
+              "truncated": false,
+              "splitFrom": false,
+              "error": null
+            }
+          ],
+          "failedChunks": 0,
+          "units": "µg/m³"
+        }
+      ],
+      "validationEligible": true,
+      "ineligibleReason": null,
+      "notes": []
+    },
+    {
+      "key": "openaq:11579",
+      "locationId": 11579,
+      "locationName": "Kodungaiyur, Chennai - TNPCB",
+      "sensorId": 12236308,
+      "parameter": "pm25",
+      "units": "µg/m³",
+      "lat": 13.1278,
+      "lon": 80.2642,
+      "provider": "CPCB",
+      "owner": "Tamil Nadu Pollution Control Board",
+      "country": "India",
+      "timezone": "Asia/Kolkata",
+      "isMonitor": true,
+      "isMobile": false,
+      "instruments": [
+        "Government Monitor"
+      ],
+      "instrumentClass": "reference",
+      "classBasis": "OpenAQ isMonitor=true (reference-grade per OpenAQ)",
+      "otherSensors": [
+        {
+          "parameter": "co",
+          "sensorId": 12236303,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no",
+          "sensorId": 12236304,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no2",
+          "sensorId": 12236305,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "nox",
+          "sensorId": 14340998,
+          "units": "ppb"
+        },
+        {
+          "parameter": "o3",
+          "sensorId": 12236306,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "pm10",
+          "sensorId": 12236307,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "relativehumidity",
+          "sensorId": 12236309,
+          "units": "%"
+        },
+        {
+          "parameter": "so2",
+          "sensorId": 12236310,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "temperature",
+          "sensorId": 12236311,
+          "units": "c"
+        },
+        {
+          "parameter": "wind_direction",
+          "sensorId": 14340999,
+          "units": "deg"
+        },
+        {
+          "parameter": "wind_speed",
+          "sensorId": 14341000,
+          "units": "m/s"
+        }
+      ],
+      "distancesKm": {
+        "CHN": 7.694290625295402
+      },
+      "nearestGroundId": "CHN",
+      "nearestKm": 7.694290625295402,
+      "foundWithinKm": {
+        "CHN": 10
+      },
+      "explicitlyInspected": false,
+      "inRange": true,
+      "datetimeFirstUtc": "2020-11-08T14:00:00Z",
+      "datetimeLastUtc": "2026-12-19T16:15:00Z",
+      "latest": {
+        "value": 73,
+        "units": "µg/m³",
+        "obsUtc": "2026-12-19T17:15:00.000Z",
+        "obsIst": "2026-12-19 22:45:00 IST",
+        "ageHours": 1.3816405555555555,
+        "problem": null,
+        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+      },
+      "has24h": true,
+      "has7d": true,
+      "has30d": true,
+      "status": "live",
+      "nativeCadenceMin": 15,
+      "windows": [
+        {
+          "label": "recent",
+          "fromUtc": "2026-10-20T18:37:53.906Z",
+          "toUtc": "2026-12-19T18:37:53.906Z",
+          "records": 1262,
+          "uniqueHours": 1262,
+          "completeness": 0.876,
+          "firstUtc": "2026-10-20T18:30:00.000Z",
+          "lastUtc": "2026-12-19T14:30:00.000Z",
+          "medianGapMin": 60,
+          "gapCount": 8,
+          "longestGapHours": 84,
+          "gaps": [
+            {
+              "fromUtc": "2026-10-23T15:30:00.000Z",
+              "toUtc": "2026-10-27T03:30:00.000Z",
+              "hours": 84
+            },
+            {
+              "fromUtc": "2026-11-03T07:30:00.000Z",
+              "toUtc": "2026-11-04T03:30:00.000Z",
+              "hours": 20
+            },
+            {
+              "fromUtc": "2026-11-08T15:30:00.000Z",
+              "toUtc": "2026-11-08T20:30:00.000Z",
+              "hours": 5
+            },
+            {
+              "fromUtc": "2026-11-28T04:30:00.000Z",
+              "toUtc": "2026-11-28T09:30:00.000Z",
+              "hours": 5
+            },
+            {
+              "fromUtc": "2026-11-30T13:30:00.000Z",
+              "toUtc": "2026-11-30T20:30:00.000Z",
+              "hours": 7
+            },
+            {
+              "fromUtc": "2026-12-05T17:30:00.000Z",
+              "toUtc": "2026-12-06T14:30:00.000Z",
+              "hours": 21
+            },
+            {
+              "fromUtc": "2026-12-10T18:30:00.000Z",
+              "toUtc": "2026-12-11T01:30:00.000Z",
+              "hours": 7
+            },
+            {
+              "fromUtc": "2026-12-13T17:30:00.000Z",
+              "toUtc": "2026-12-14T05:30:00.000Z",
+              "hours": 12
+            }
+          ],
+          "duplicatesDropped": 0,
+          "conflictingDuplicates": 0,
+          "invalidTimestamps": 0,
+          "invalidValues": 0,
+          "unitMismatch": false,
+          "truncated": false,
+          "pages": 2,
+          "fetchError": null,
+          "skipped": null,
+          "qc": {
+            "policy": "standard",
+            "input": 1262,
+            "staggeredDropped": 0,
+            "excluded": 22,
+            "retained": 1240,
+            "flaggedRetained": 0,
+            "excludedBy": {
+              "low_coverage": 22
+            },
+            "flagged": {
+              "low_coverage": 22
+            }
+          },
+          "chunks": [
+            {
+              "fromUtc": "2026-10-20T18:08:03.872Z",
+              "toUtc": "2026-11-19T18:08:03.872Z",
+              "records": 609,
+              "pages": 1,
+              "truncated": false,
+              "splitFrom": false,
+              "error": null
+            },
+            {
+              "fromUtc": "2026-11-19T17:08:03.872Z",
+              "toUtc": "2026-12-19T18:08:03.872Z",
+              "records": 653,
+              "pages": 1,
+              "truncated": false,
+              "splitFrom": false,
+              "error": null
+            }
+          ],
+          "failedChunks": 0,
+          "units": "µg/m³"
+        }
+      ],
+      "validationEligible": true,
+      "ineligibleReason": null,
+      "notes": []
+    },
+    {
+      "key": "openaq:6552300",
+      "locationId": 6552300,
+      "locationName": "Chennai",
+      "sensorId": 17770786,
+      "parameter": "pm25",
+      "units": "µg/m³",
+      "lat": 12.99121,
+      "lon": 80.235,
+      "provider": "AirGradient",
+      "owner": "AirGradient",
+      "country": "India",
+      "timezone": "Asia/Kolkata",
+      "isMonitor": false,
+      "isMobile": false,
+      "instruments": [
+        "Unknown AirGradient Sensor"
+      ],
+      "instrumentClass": "low-cost",
+      "classBasis": "OpenAQ isMonitor=false (not a reference monitor per OpenAQ; low-cost/other)",
+      "otherSensors": [
+        {
+          "parameter": "pm1",
+          "sensorId": 17770785,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "relativehumidity",
+          "sensorId": 17770787,
+          "units": "%"
+        },
+        {
+          "parameter": "temperature",
+          "sensorId": 17770788,
+          "units": "c"
+        },
+        {
+          "parameter": "um003",
+          "sensorId": 17770789,
+          "units": "particles/cm³"
+        }
+      ],
+      "distancesKm": {
+        "CHN": 7.819816672654553
+      },
+      "nearestGroundId": "CHN",
+      "nearestKm": 7.819816672654553,
+      "foundWithinKm": {
+        "CHN": 10
+      },
+      "explicitlyInspected": false,
+      "inRange": true,
+      "datetimeFirstUtc": "2026-11-29T06:00:00Z",
+      "datetimeLastUtc": "2026-12-05T07:00:00Z",
+      "latest": {
+        "value": 57.5,
+        "units": "µg/m³",
+        "obsUtc": "2026-12-05T07:00:00.000Z",
+        "obsIst": "2026-12-05 12:30:00 IST",
+        "ageHours": 347.6316405555556,
+        "problem": null,
+        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+      },
+      "has24h": false,
+      "has7d": false,
+      "has30d": true,
+      "status": "last-30d",
+      "nativeCadenceMin": null,
+      "windows": [
+        {
+          "label": "recent",
+          "fromUtc": "2026-10-20T18:37:53.906Z",
+          "toUtc": "2026-12-19T18:37:53.906Z",
+          "records": 9,
+          "uniqueHours": 9,
+          "completeness": 0.006,
+          "firstUtc": "2026-11-29T06:30:00.000Z",
+          "lastUtc": "2026-12-05T07:30:00.000Z",
+          "medianGapMin": 540,
+          "gapCount": 4,
+          "longestGapHours": 70,
+          "gaps": [
+            {
+              "fromUtc": "2026-11-29T08:30:00.000Z",
+              "toUtc": "2026-12-02T06:30:00.000Z",
+              "hours": 70
+            },
+            {
+              "fromUtc": "2026-12-02T08:30:00.000Z",
+              "toUtc": "2026-12-03T14:30:00.000Z",
+              "hours": 30
+            },
+            {
+              "fromUtc": "2026-12-03T14:30:00.000Z",
+              "toUtc": "2026-12-04T07:30:00.000Z",
+              "hours": 17
+            },
+            {
+              "fromUtc": "2026-12-04T07:30:00.000Z",
+              "toUtc": "2026-12-05T07:30:00.000Z",
+              "hours": 24
+            }
+          ],
+          "duplicatesDropped": 0,
+          "conflictingDuplicates": 0,
+          "invalidTimestamps": 0,
+          "invalidValues": 0,
+          "unitMismatch": false,
+          "truncated": false,
+          "pages": 2,
+          "fetchError": null,
+          "skipped": "only 9 usable hourly record(s) (< 48) — not used as a site",
+          "qc": {
+            "policy": "standard",
+            "input": 9,
+            "staggeredDropped": 0,
+            "excluded": 0,
+            "retained": 9,
+            "flaggedRetained": 0,
+            "excludedBy": {},
+            "flagged": {}
+          },
+          "chunks": [
+            {
+              "fromUtc": "2026-10-20T18:08:03.872Z",
+              "toUtc": "2026-11-19T18:08:03.872Z",
+              "records": 0,
+              "pages": 1,
+              "truncated": false,
+              "splitFrom": false,
+              "error": null
+            },
+            {
+              "fromUtc": "2026-11-19T17:08:03.872Z",
+              "toUtc": "2026-12-19T18:08:03.872Z",
+              "records": 9,
+              "pages": 1,
+              "truncated": false,
+              "splitFrom": false,
+              "error": null
+            }
+          ],
+          "failedChunks": 0,
+          "units": "µg/m³"
+        }
+      ],
+      "validationEligible": false,
+      "ineligibleReason": "only 9 usable hourly record(s) (< 48) — not used as a site",
+      "notes": []
+    },
+    {
+      "key": "openaq:2586",
+      "locationId": 2586,
+      "locationName": "Manali, Chennai - CPCB",
+      "sensorId": 12235653,
+      "parameter": "pm25",
+      "units": "µg/m³",
+      "lat": 13.164544,
+      "lon": 80.26285,
+      "provider": "CPCB",
+      "owner": "Central Pollution Control Board",
+      "country": "India",
+      "timezone": "Asia/Kolkata",
+      "isMonitor": true,
+      "isMobile": false,
+      "instruments": [
+        "Government Monitor"
+      ],
+      "instrumentClass": "reference",
+      "classBasis": "OpenAQ isMonitor=true (reference-grade per OpenAQ)",
+      "otherSensors": [
+        {
+          "parameter": "co",
+          "sensorId": 12235648,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no",
+          "sensorId": 12235649,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no2",
+          "sensorId": 12235650,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "nox",
+          "sensorId": 14340870,
+          "units": "ppb"
+        },
+        {
+          "parameter": "o3",
+          "sensorId": 12235651,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "pm10",
+          "sensorId": 12235652,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "relativehumidity",
+          "sensorId": 12235654,
+          "units": "%"
+        },
+        {
+          "parameter": "so2",
+          "sensorId": 12235655,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "temperature",
+          "sensorId": 12235656,
+          "units": "c"
+        },
+        {
+          "parameter": "wind_direction",
+          "sensorId": 14340871,
+          "units": "deg"
+        },
+        {
+          "parameter": "wind_speed",
+          "sensorId": 14340872,
+          "units": "m/s"
+        }
+      ],
+      "distancesKm": {
+        "CHN": 11.707776563844398
+      },
+      "nearestGroundId": "CHN",
+      "nearestKm": 11.707776563844398,
+      "foundWithinKm": {
+        "CHN": 25
+      },
+      "explicitlyInspected": false,
+      "inRange": true,
+      "datetimeFirstUtc": "2017-02-18T22:00:00Z",
+      "datetimeLastUtc": "2026-12-19T16:00:00Z",
+      "latest": {
+        "value": 34.46,
+        "units": "µg/m³",
+        "obsUtc": "2026-12-19T17:00:00.000Z",
+        "obsIst": "2026-12-19 22:30:00 IST",
+        "ageHours": 1.6316405555555555,
+        "problem": null,
+        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+      },
+      "has24h": true,
+      "has7d": true,
+      "has30d": true,
+      "status": "live",
+      "nativeCadenceMin": 15,
+      "windows": [
+        {
+          "label": "recent",
+          "fromUtc": "2026-10-20T18:37:53.906Z",
+          "toUtc": "2026-12-19T18:37:53.906Z",
+          "records": 1110,
+          "uniqueHours": 1110,
+          "completeness": 0.771,
+          "firstUtc": "2026-10-20T18:30:00.000Z",
+          "lastUtc": "2026-12-19T14:30:00.000Z",
+          "medianGapMin": 60,
+          "gapCount": 17,
+          "longestGapHours": 84,
+          "gaps": [
+            {
+              "fromUtc": "2026-10-20T22:30:00.000Z",
+              "toUtc": "2026-10-21T03:30:00.000Z",
+              "hours": 5
+            },
+            {
+              "fromUtc": "2026-10-21T05:30:00.000Z",
+              "toUtc": "2026-10-21T13:30:00.000Z",
+              "hours": 8
+            },
+            {
+              "fromUtc": "2026-10-23T15:30:00.000Z",
+              "toUtc": "2026-10-27T03:30:00.000Z",
+              "hours": 84
+            },
+            {
+              "fromUtc": "2026-11-03T07:30:00.000Z",
+              "toUtc": "2026-11-04T03:30:00.000Z",
+              "hours": 20
+            },
+            {
+              "fromUtc": "2026-11-14T07:30:00.000Z",
+              "toUtc": "2026-11-16T04:30:00.000Z",
+              "hours": 45
+            },
+            {
+              "fromUtc": "2026-11-16T09:30:00.000Z",
+              "toUtc": "2026-11-17T03:30:00.000Z",
+              "hours": 18
+            },
+            {
+              "fromUtc": "2026-11-21T16:30:00.000Z",
+              "toUtc": "2026-11-23T03:30:00.000Z",
+              "hours": 35
+            },
+            {
+              "fromUtc": "2026-11-23T17:30:00.000Z",
+              "toUtc": "2026-11-24T06:30:00.000Z",
+              "hours": 13
+            },
+            {
+              "fromUtc": "2026-11-24T17:30:00.000Z",
+              "toUtc": "2026-11-25T05:30:00.000Z",
+              "hours": 12
+            },
+            {
+              "fromUtc": "2026-11-27T03:30:00.000Z",
+              "toUtc": "2026-11-27T07:30:00.000Z",
+              "hours": 4
+            }
+          ],
+          "duplicatesDropped": 0,
+          "conflictingDuplicates": 0,
+          "invalidTimestamps": 0,
+          "invalidValues": 0,
+          "unitMismatch": false,
+          "truncated": false,
+          "pages": 2,
+          "fetchError": null,
+          "skipped": null,
+          "qc": {
+            "policy": "standard",
+            "input": 1110,
+            "staggeredDropped": 0,
+            "excluded": 31,
+            "retained": 1079,
+            "flaggedRetained": 7,
+            "excludedBy": {
+              "low_coverage": 30,
+              "isolated_spike": 1
+            },
+            "flagged": {
+              "low_coverage": 30,
+              "stuck_value": 7,
+              "high_value": 1,
+              "isolated_spike": 1
+            }
+          },
+          "chunks": [
+            {
+              "fromUtc": "2026-10-20T18:08:03.872Z",
+              "toUtc": "2026-11-19T18:08:03.872Z",
+              "records": 538,
+              "pages": 1,
+              "truncated": false,
+              "splitFrom": false,
+              "error": null
+            },
+            {
+              "fromUtc": "2026-11-19T17:08:03.872Z",
+              "toUtc": "2026-12-19T18:08:03.872Z",
+              "records": 572,
+              "pages": 1,
+              "truncated": false,
+              "splitFrom": false,
+              "error": null
+            }
+          ],
+          "failedChunks": 0,
+          "units": "µg/m³"
+        }
+      ],
+      "validationEligible": true,
+      "ineligibleReason": null,
+      "notes": []
+    },
+    {
+      "key": "openaq:5558",
+      "locationId": 5558,
+      "locationName": "Alandur Bus Depot, Chennai - CPCB",
+      "sensorId": 14680,
+      "parameter": "pm25",
+      "units": "µg/m³",
+      "lat": 12.909916100000002,
+      "lon": 80.1076538,
+      "provider": "caaqm",
+      "owner": "Unknown Governmental Organization",
+      "country": "India",
+      "timezone": "Asia/Kolkata",
+      "isMonitor": true,
+      "isMobile": false,
+      "instruments": [
+        "Government Monitor"
+      ],
+      "instrumentClass": "reference",
+      "classBasis": "OpenAQ isMonitor=true (reference-grade per OpenAQ)",
+      "otherSensors": [
+        {
+          "parameter": "co",
+          "sensorId": 14690,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no2",
+          "sensorId": 14681,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "o3",
+          "sensorId": 14689,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "pm10",
+          "sensorId": 1305373,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "so2",
+          "sensorId": 14682,
+          "units": "µg/m³"
+        }
+      ],
+      "distancesKm": {
+        "CHN": 22.724257991881444
+      },
+      "nearestGroundId": "CHN",
+      "nearestKm": 22.724257991881444,
+      "foundWithinKm": {
+        "CHN": 25
+      },
+      "explicitlyInspected": false,
+      "inRange": true,
+      "datetimeFirstUtc": "2018-03-09T05:30:00Z",
+      "datetimeLastUtc": "2022-10-31T01:45:00Z",
+      "latest": {
+        "value": 88.77,
+        "units": "µg/m³",
+        "obsUtc": "2022-10-31T01:45:00.000Z",
+        "obsIst": "2022-10-31 07:15:00 IST",
+        "ageHours": 36256.881640555555,
+        "problem": null,
+        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+      },
+      "has24h": false,
+      "has7d": false,
+      "has30d": false,
+      "status": "dormant",
+      "nativeCadenceMin": null,
+      "windows": [
+        {
+          "label": "recent",
+          "fromUtc": "2026-10-20T18:37:53.906Z",
+          "toUtc": "2026-12-19T18:37:53.906Z",
+          "records": 0,
+          "uniqueHours": 0,
+          "completeness": null,
+          "firstUtc": null,
+          "lastUtc": null,
+          "medianGapMin": null,
+          "gapCount": 0,
+          "longestGapHours": 0,
+          "gaps": [],
+          "duplicatesDropped": 0,
+          "conflictingDuplicates": 0,
+          "invalidTimestamps": 0,
+          "invalidValues": 0,
+          "unitMismatch": false,
+          "truncated": false,
+          "pages": 0,
+          "fetchError": null,
+          "skipped": "sensor has no data in this window (by its first/last dates)",
+          "qc": null,
+          "chunks": [],
+          "failedChunks": 0
+        }
+      ],
+      "validationEligible": false,
+      "ineligibleReason": "sensor has no data in this window (by its first/last dates)",
+      "notes": []
+    },
+    {
+      "key": "openaq:10780",
+      "locationId": 10780,
+      "locationName": "Manali Village, Chennai - TNPCB",
+      "sensorId": 12235796,
+      "parameter": "pm25",
+      "units": "µg/m³",
+      "lat": 13.1662,
+      "lon": 80.2584,
+      "provider": "CPCB",
+      "owner": "Tamil Nadu Pollution Control Board",
+      "country": "India",
+      "timezone": "Asia/Kolkata",
+      "isMonitor": true,
+      "isMobile": false,
+      "instruments": [
+        "Government Monitor"
+      ],
+      "instrumentClass": "reference",
+      "classBasis": "OpenAQ isMonitor=true (reference-grade per OpenAQ)",
+      "otherSensors": [
+        {
+          "parameter": "co",
+          "sensorId": 12235791,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no",
+          "sensorId": 12235792,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no2",
+          "sensorId": 12235793,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "nox",
+          "sensorId": 14340913,
+          "units": "ppb"
+        },
+        {
+          "parameter": "o3",
+          "sensorId": 12235794,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "pm10",
+          "sensorId": 12235795,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "relativehumidity",
+          "sensorId": 12235797,
+          "units": "%"
+        },
+        {
+          "parameter": "so2",
+          "sensorId": 12235798,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "temperature",
+          "sensorId": 12235799,
+          "units": "c"
+        },
+        {
+          "parameter": "wind_direction",
+          "sensorId": 14340914,
+          "units": "deg"
+        },
+        {
+          "parameter": "wind_speed",
+          "sensorId": 14340915,
+          "units": "m/s"
+        }
+      ],
+      "distancesKm": {
+        "CHN": 11.843903728232215
+      },
+      "nearestGroundId": "CHN",
+      "nearestKm": 11.843903728232215,
+      "foundWithinKm": {
+        "CHN": 25
+      },
+      "explicitlyInspected": false,
+      "inRange": true,
+      "datetimeFirstUtc": "2019-07-19T06:00:00Z",
+      "datetimeLastUtc": "2026-12-19T16:15:00Z",
+      "latest": {
+        "value": 42.3,
+        "units": "µg/m³",
+        "obsUtc": "2026-12-19T17:15:00.000Z",
+        "obsIst": "2026-12-19 22:45:00 IST",
+        "ageHours": 1.3816405555555555,
+        "problem": null,
+        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+      },
+      "has24h": true,
+      "has7d": true,
+      "has30d": true,
+      "status": "live",
+      "nativeCadenceMin": 15,
+      "windows": [
+        {
+          "label": "recent",
+          "fromUtc": "2026-10-20T18:37:53.906Z",
+          "toUtc": "2026-12-19T18:37:53.906Z",
+          "records": 1223,
+          "uniqueHours": 1223,
+          "completeness": 0.849,
+          "firstUtc": "2026-10-20T18:30:00.000Z",
+          "lastUtc": "2026-12-19T14:30:00.000Z",
+          "medianGapMin": 60,
+          "gapCount": 12,
+          "longestGapHours": 84,
+          "gaps": [
+            {
+              "fromUtc": "2026-10-23T15:30:00.000Z",
+              "toUtc": "2026-10-27T03:30:00.000Z",
+              "hours": 84
+            },
+            {
+              "fromUtc": "2026-10-29T03:30:00.000Z",
+              "toUtc": "2026-10-29T07:30:00.000Z",
+              "hours": 4
+            },
+            {
+              "fromUtc": "2026-11-01T05:30:00.000Z",
+              "toUtc": "2026-11-01T09:30:00.000Z",
+              "hours": 4
+            },
+            {
+              "fromUtc": "2026-11-03T07:30:00.000Z",
+              "toUtc": "2026-11-04T03:30:00.000Z",
+              "hours": 20
+            },
+            {
+              "fromUtc": "2026-11-07T05:30:00.000Z",
+              "toUtc": "2026-11-07T09:30:00.000Z",
+              "hours": 4
+            },
+            {
+              "fromUtc": "2026-11-12T04:30:00.000Z",
+              "toUtc": "2026-11-12T09:30:00.000Z",
+              "hours": 5
+            },
+            {
+              "fromUtc": "2026-11-28T04:30:00.000Z",
+              "toUtc": "2026-11-28T09:30:00.000Z",
+              "hours": 5
+            },
+            {
+              "fromUtc": "2026-11-30T13:30:00.000Z",
+              "toUtc": "2026-11-30T20:30:00.000Z",
+              "hours": 7
+            },
+            {
+              "fromUtc": "2026-12-03T15:30:00.000Z",
+              "toUtc": "2026-12-03T19:30:00.000Z",
+              "hours": 4
+            },
+            {
+              "fromUtc": "2026-12-05T17:30:00.000Z",
+              "toUtc": "2026-12-06T14:30:00.000Z",
+              "hours": 21
+            }
+          ],
+          "duplicatesDropped": 0,
+          "conflictingDuplicates": 0,
+          "invalidTimestamps": 0,
+          "invalidValues": 0,
+          "unitMismatch": false,
+          "truncated": false,
+          "pages": 2,
+          "fetchError": null,
+          "skipped": null,
+          "qc": {
+            "policy": "standard",
+            "input": 1223,
+            "staggeredDropped": 0,
+            "excluded": 31,
+            "retained": 1192,
+            "flaggedRetained": 4,
+            "excludedBy": {
+              "low_coverage": 31
+            },
+            "flagged": {
+              "low_coverage": 31,
+              "high_value": 4
+            }
+          },
+          "chunks": [
+            {
+              "fromUtc": "2026-10-20T18:08:03.872Z",
+              "toUtc": "2026-11-19T18:08:03.872Z",
+              "records": 586,
+              "pages": 1,
+              "truncated": false,
+              "splitFrom": false,
+              "error": null
+            },
+            {
+              "fromUtc": "2026-11-19T17:08:03.872Z",
+              "toUtc": "2026-12-19T18:08:03.872Z",
+              "records": 637,
+              "pages": 1,
+              "truncated": false,
+              "splitFrom": false,
+              "error": null
+            }
+          ],
+          "failedChunks": 0,
+          "units": "µg/m³"
+        }
+      ],
+      "validationEligible": true,
+      "ineligibleReason": null,
+      "notes": []
+    },
+    {
+      "key": "openaq:12046",
+      "locationId": 12046,
+      "locationName": "Perungudi, Chennai - TNPCB",
+      "sensorId": 12236290,
+      "parameter": "pm25",
+      "units": "µg/m³",
+      "lat": 12.9533,
+      "lon": 80.2357,
+      "provider": "CPCB",
+      "owner": "Tamil Nadu Pollution Control Board",
+      "country": "India",
+      "timezone": "Asia/Kolkata",
+      "isMonitor": true,
+      "isMobile": false,
+      "instruments": [
+        "Government Monitor"
+      ],
+      "instrumentClass": "reference",
+      "classBasis": "OpenAQ isMonitor=true (reference-grade per OpenAQ)",
+      "otherSensors": [
+        {
+          "parameter": "co",
+          "sensorId": 12236285,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no",
+          "sensorId": 12236286,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no2",
+          "sensorId": 12236287,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "nox",
+          "sensorId": 14340992,
+          "units": "ppb"
+        },
+        {
+          "parameter": "o3",
+          "sensorId": 12236288,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "pm10",
+          "sensorId": 12236289,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "relativehumidity",
+          "sensorId": 12236291,
+          "units": "%"
+        },
+        {
+          "parameter": "so2",
+          "sensorId": 12236292,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "temperature",
+          "sensorId": 12236293,
+          "units": "c"
+        },
+        {
+          "parameter": "wind_direction",
+          "sensorId": 14340993,
+          "units": "deg"
+        },
+        {
+          "parameter": "wind_speed",
+          "sensorId": 14340994,
+          "units": "m/s"
+        }
+      ],
+      "distancesKm": {
+        "CHN": 11.965242556125814
+      },
+      "nearestGroundId": "CHN",
+      "nearestKm": 11.965242556125814,
+      "foundWithinKm": {
+        "CHN": 25
+      },
+      "explicitlyInspected": false,
+      "inRange": true,
+      "datetimeFirstUtc": "2025-02-18T20:15:00Z",
+      "datetimeLastUtc": "2026-12-19T16:30:00Z",
+      "latest": {
+        "value": 59.4,
+        "units": "µg/m³",
+        "obsUtc": "2026-12-19T17:15:00.000Z",
+        "obsIst": "2026-12-19 22:45:00 IST",
+        "ageHours": 1.3816405555555555,
+        "problem": null,
+        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+      },
+      "has24h": true,
+      "has7d": true,
+      "has30d": true,
+      "status": "live",
+      "nativeCadenceMin": 15,
+      "windows": [
+        {
+          "label": "recent",
+          "fromUtc": "2026-10-20T18:37:53.906Z",
+          "toUtc": "2026-12-19T18:37:53.906Z",
+          "records": 1214,
+          "uniqueHours": 1214,
+          "completeness": 0.843,
+          "firstUtc": "2026-10-20T18:30:00.000Z",
+          "lastUtc": "2026-12-19T14:30:00.000Z",
+          "medianGapMin": 60,
+          "gapCount": 12,
+          "longestGapHours": 84,
+          "gaps": [
+            {
+              "fromUtc": "2026-10-22T09:30:00.000Z",
+              "toUtc": "2026-10-23T03:30:00.000Z",
+              "hours": 18
+            },
+            {
+              "fromUtc": "2026-10-23T15:30:00.000Z",
+              "toUtc": "2026-10-27T03:30:00.000Z",
+              "hours": 84
+            },
+            {
+              "fromUtc": "2026-11-03T07:30:00.000Z",
+              "toUtc": "2026-11-04T03:30:00.000Z",
+              "hours": 20
+            },
+            {
+              "fromUtc": "2026-11-22T16:30:00.000Z",
+              "toUtc": "2026-11-22T21:30:00.000Z",
+              "hours": 5
+            },
+            {
+              "fromUtc": "2026-11-22T22:30:00.000Z",
+              "toUtc": "2026-11-23T13:30:00.000Z",
+              "hours": 15
+            },
+            {
+              "fromUtc": "2026-11-23T18:30:00.000Z",
+              "toUtc": "2026-11-23T23:30:00.000Z",
+              "hours": 5
+            },
+            {
+              "fromUtc": "2026-11-27T01:30:00.000Z",
+              "toUtc": "2026-11-27T07:30:00.000Z",
+              "hours": 6
+            },
+            {
+              "fromUtc": "2026-11-28T01:30:00.000Z",
+              "toUtc": "2026-11-28T15:30:00.000Z",
+              "hours": 14
+            },
+            {
+              "fromUtc": "2026-11-30T14:30:00.000Z",
+              "toUtc": "2026-11-30T20:30:00.000Z",
+              "hours": 6
+            },
+            {
+              "fromUtc": "2026-12-05T17:30:00.000Z",
+              "toUtc": "2026-12-06T14:30:00.000Z",
+              "hours": 21
+            }
+          ],
+          "duplicatesDropped": 0,
+          "conflictingDuplicates": 0,
+          "invalidTimestamps": 0,
+          "invalidValues": 0,
+          "unitMismatch": false,
+          "truncated": false,
+          "pages": 2,
+          "fetchError": null,
+          "skipped": null,
+          "qc": {
+            "policy": "standard",
+            "input": 1214,
+            "staggeredDropped": 0,
+            "excluded": 53,
+            "retained": 1161,
+            "flaggedRetained": 57,
+            "excludedBy": {
+              "low_coverage": 53
+            },
+            "flagged": {
+              "low_coverage": 53,
+              "stuck_value": 61
+            }
+          },
+          "chunks": [
+            {
+              "fromUtc": "2026-10-20T18:08:03.872Z",
+              "toUtc": "2026-11-19T18:08:03.872Z",
+              "records": 600,
+              "pages": 1,
+              "truncated": false,
+              "splitFrom": false,
+              "error": null
+            },
+            {
+              "fromUtc": "2026-11-19T17:08:03.872Z",
+              "toUtc": "2026-12-19T18:08:03.872Z",
+              "records": 614,
+              "pages": 1,
+              "truncated": false,
+              "splitFrom": false,
+              "error": null
+            }
+          ],
+          "failedChunks": 0,
+          "units": "µg/m³"
+        }
+      ],
+      "validationEligible": true,
+      "ineligibleReason": null,
+      "notes": []
+    },
+    {
+      "key": "openaq:3409319",
+      "locationId": 3409319,
+      "locationName": "Alandur Bus Depot, Chennai - CPCB",
+      "sensorId": 12235549,
+      "parameter": "pm25",
+      "units": "µg/m³",
+      "lat": 12.9099161,
+      "lon": 80.1076538,
+      "provider": "CPCB",
+      "owner": "Central Pollution Control Board",
+      "country": "India",
+      "timezone": "Asia/Kolkata",
+      "isMonitor": true,
+      "isMobile": false,
+      "instruments": [
+        "Government Monitor"
+      ],
+      "instrumentClass": "reference",
+      "classBasis": "OpenAQ isMonitor=true (reference-grade per OpenAQ)",
+      "otherSensors": [
+        {
+          "parameter": "co",
+          "sensorId": 12235544,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no",
+          "sensorId": 12235545,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no2",
+          "sensorId": 12235546,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "nox",
+          "sensorId": 14341857,
+          "units": "ppb"
+        },
+        {
+          "parameter": "o3",
+          "sensorId": 12235547,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "pm10",
+          "sensorId": 12235548,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "relativehumidity",
+          "sensorId": 14484666,
+          "units": "%"
+        },
+        {
+          "parameter": "so2",
+          "sensorId": 12235550,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "temperature",
+          "sensorId": 14018152,
+          "units": "c"
+        },
+        {
+          "parameter": "wind_direction",
+          "sensorId": 14341858,
+          "units": "deg"
+        },
+        {
+          "parameter": "wind_speed",
+          "sensorId": 14341859,
+          "units": "m/s"
+        }
+      ],
+      "distancesKm": {
+        "CHN": 22.724257991881586
+      },
+      "nearestGroundId": "CHN",
+      "nearestKm": 22.724257991881586,
+      "foundWithinKm": {
+        "CHN": 25
+      },
+      "explicitlyInspected": false,
+      "inRange": true,
+      "datetimeFirstUtc": "2025-02-18T20:15:00Z",
+      "datetimeLastUtc": "2025-12-02T11:00:00Z",
+      "latest": {
+        "value": 30.16,
+        "units": "µg/m³",
+        "obsUtc": "2025-12-02T11:00:00.000Z",
+        "obsIst": "2025-12-02 16:30:00 IST",
+        "ageHours": 9175.631640555555,
+        "problem": null,
+        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+      },
+      "has24h": false,
+      "has7d": false,
+      "has30d": false,
+      "status": "dormant",
+      "nativeCadenceMin": null,
+      "windows": [
+        {
+          "label": "recent",
+          "fromUtc": "2026-10-20T18:37:53.906Z",
+          "toUtc": "2026-12-19T18:37:53.906Z",
+          "records": 0,
+          "uniqueHours": 0,
+          "completeness": null,
+          "firstUtc": null,
+          "lastUtc": null,
+          "medianGapMin": null,
+          "gapCount": 0,
+          "longestGapHours": 0,
+          "gaps": [],
+          "duplicatesDropped": 0,
+          "conflictingDuplicates": 0,
+          "invalidTimestamps": 0,
+          "invalidValues": 0,
+          "unitMismatch": false,
+          "truncated": false,
+          "pages": 0,
+          "fetchError": null,
+          "skipped": "sensor has no data in this window (by its first/last dates)",
+          "qc": null,
+          "chunks": [],
+          "failedChunks": 0
+        }
+      ],
+      "validationEligible": false,
+      "ineligibleReason": "sensor has no data in this window (by its first/last dates)",
+      "notes": []
+    }
+  ],
+  "coverage": [
+    {
+      "groundId": "CHN",
+      "name": "Chennai demo ground (city-centre placeholder)",
+      "locationsByRadius": {
+        "1km": 1,
+        "5km": 4,
+        "10km": 10,
+        "25km": 15
+      },
+      "pm25SensorsByRadius": {
+        "1km": 1,
+        "5km": 4,
+        "10km": 10,
+        "25km": 15
+      },
+      "nearestPm25": {
+        "key": "openaq:2461",
+        "name": "US Diplomatic Post: Chennai",
+        "km": 0.87
+      },
+      "nearestReporting24h": {
+        "key": "openaq:11581",
+        "name": "Arumbakkam, Chennai - TNPCB",
+        "km": 4.26
+      }
+    }
+  ],
+  "windows": [
+    {
+      "label": "recent",
+      "fromUtc": "2026-10-20T18:37:53.906Z",
+      "toUtc": "2026-12-19T18:37:53.906Z",
+      "assessment": {
+        "sparseSensors": 2,
+        "sensorsConsidered": 8,
+        "distinctSites": 8,
+        "alignedHours3": 1263,
+        "alignedHours2": 1265,
+        "spanDays": 59.833333333333336,
+        "trainAligned": 881,
+        "testAligned": 382,
+        "classification": "suitable",
+        "reasons": [
+          "8 distinct sites, 1263 aligned hours over 59.8 days; train 881 / test 382.",
+          "2 sensor(s) have fewer than 48 usable hourly records and are not counted as sites."
+        ]
+      },
+      "overlap": [
+        {
+          "a": "openaq:11581",
+          "b": "openaq:11579",
+          "overlappingHours": 1226,
+          "medianAbsDiff": 8.9,
+          "conflictHours": 39
+        },
+        {
+          "a": "openaq:11581",
+          "b": "openaq:10780",
+          "overlappingHours": 1175,
+          "medianAbsDiff": 10.700000000000003,
+          "conflictHours": 38
+        },
+        {
+          "a": "openaq:11579",
+          "b": "openaq:10780",
+          "overlappingHours": 1172,
+          "medianAbsDiff": 10.900000000000006,
+          "conflictHours": 68
+        },
+        {
+          "a": "openaq:11581",
+          "b": "openaq:11578",
+          "overlappingHours": 1147,
+          "medianAbsDiff": 8,
+          "conflictHours": 49
+        },
+        {
+          "a": "openaq:11578",
+          "b": "openaq:11579",
+          "overlappingHours": 1147,
+          "medianAbsDiff": 9.900000000000002,
+          "conflictHours": 63
+        },
+        {
+          "a": "openaq:11579",
+          "b": "openaq:12046",
+          "overlappingHours": 1143,
+          "medianAbsDiff": 10.699999999999996,
+          "conflictHours": 80
+        },
+        {
+          "a": "openaq:11581",
+          "b": "openaq:12046",
+          "overlappingHours": 1140,
+          "medianAbsDiff": 7.740000000000001,
+          "conflictHours": 58
+        },
+        {
+          "a": "openaq:11578",
+          "b": "openaq:10780",
+          "overlappingHours": 1100,
+          "medianAbsDiff": 8.000000000000004,
+          "conflictHours": 32
+        },
+        {
+          "a": "openaq:10780",
+          "b": "openaq:12046",
+          "overlappingHours": 1098,
+          "medianAbsDiff": 7.899999999999999,
+          "conflictHours": 45
+        },
+        {
+          "a": "openaq:11578",
+          "b": "openaq:12046",
+          "overlappingHours": 1076,
+          "medianAbsDiff": 4.62,
+          "conflictHours": 16
+        },
+        {
+          "a": "openaq:11581",
+          "b": "openaq:2586",
+          "overlappingHours": 1068,
+          "medianAbsDiff": 16.5,
+          "conflictHours": 239
+        },
+        {
+          "a": "openaq:11579",
+          "b": "openaq:2586",
+          "overlappingHours": 1063,
+          "medianAbsDiff": 15.500000000000004,
+          "conflictHours": 238
+        },
+        {
+          "a": "openaq:2586",
+          "b": "openaq:10780",
+          "overlappingHours": 1021,
+          "medianAbsDiff": 12.699999999999996,
+          "conflictHours": 189
+        },
+        {
+          "a": "openaq:2586",
+          "b": "openaq:12046",
+          "overlappingHours": 1004,
+          "medianAbsDiff": 11.5,
+          "conflictHours": 147
+        },
+        {
+          "a": "openaq:11578",
+          "b": "openaq:2586",
+          "overlappingHours": 999,
+          "medianAbsDiff": 11.100000000000001,
+          "conflictHours": 145
+        },
+        {
+          "a": "openaq:5655",
+          "b": "openaq:11579",
+          "overlappingHours": 901,
+          "medianAbsDiff": 22,
+          "conflictHours": 295
+        },
+        {
+          "a": "openaq:11581",
+          "b": "openaq:5655",
+          "overlappingHours": 900,
+          "medianAbsDiff": 21.099999999999994,
+          "conflictHours": 266
+        },
+        {
+          "a": "openaq:5655",
+          "b": "openaq:11578",
+          "overlappingHours": 878,
+          "medianAbsDiff": 18.900000000000002,
+          "conflictHours": 269
+        },
+        {
+          "a": "openaq:5655",
+          "b": "openaq:10780",
+          "overlappingHours": 873,
+          "medianAbsDiff": 14.900000000000002,
+          "conflictHours": 174
+        },
+        {
+          "a": "openaq:5655",
+          "b": "openaq:12046",
+          "overlappingHours": 869,
+          "medianAbsDiff": 20.200000000000003,
+          "conflictHours": 286
+        },
+        {
+          "a": "openaq:5655",
+          "b": "openaq:2586",
+          "overlappingHours": 806,
+          "medianAbsDiff": 13.200000000000003,
+          "conflictHours": 155
+        },
+        {
+          "a": "openaq:8558",
+          "b": "openaq:11581",
+          "overlappingHours": 267,
+          "medianAbsDiff": 6.600000000000001,
+          "conflictHours": 25
+        },
+        {
+          "a": "openaq:8558",
+          "b": "openaq:11579",
+          "overlappingHours": 267,
+          "medianAbsDiff": 11.200000000000003,
+          "conflictHours": 29
+        },
+        {
+          "a": "openaq:8558",
+          "b": "openaq:10780",
+          "overlappingHours": 261,
+          "medianAbsDiff": 20.4,
+          "conflictHours": 25
+        },
+        {
+          "a": "openaq:8558",
+          "b": "openaq:12046",
+          "overlappingHours": 250,
+          "medianAbsDiff": 8.5,
+          "conflictHours": 21
+        },
+        {
+          "a": "openaq:8558",
+          "b": "openaq:11578",
+          "overlappingHours": 213,
+          "medianAbsDiff": 7.099999999999994,
+          "conflictHours": 18
+        },
+        {
+          "a": "openaq:8558",
+          "b": "openaq:2586",
+          "overlappingHours": 182,
+          "medianAbsDiff": 12.799999999999997,
+          "conflictHours": 26
+        },
+        {
+          "a": "openaq:8558",
+          "b": "openaq:5655",
+          "overlappingHours": 166,
+          "medianAbsDiff": 31.4,
+          "conflictHours": 73
+        }
+      ],
+      "observationCount": 8287
+    }
+  ],
+  "selectedWindow": {
+    "label": "recent",
+    "fromUtc": "2026-10-20T18:37:53.906Z",
+    "toUtc": "2026-12-19T18:37:53.906Z",
+    "assessment": {
+      "sparseSensors": 2,
+      "sensorsConsidered": 8,
+      "distinctSites": 8,
+      "alignedHours3": 1263,
+      "alignedHours2": 1265,
+      "spanDays": 59.833333333333336,
+      "trainAligned": 881,
+      "testAligned": 382,
+      "classification": "suitable",
+      "reasons": [
+        "8 distinct sites, 1263 aligned hours over 59.8 days; train 881 / test 382.",
+        "2 sensor(s) have fewer than 48 usable hourly records and are not counted as sites."
+      ]
+    },
+    "overlap": [
+      {
+        "a": "openaq:11581",
+        "b": "openaq:11579",
+        "overlappingHours": 1226,
+        "medianAbsDiff": 8.9,
+        "conflictHours": 39
+      },
+      {
+        "a": "openaq:11581",
+        "b": "openaq:10780",
+        "overlappingHours": 1175,
+        "medianAbsDiff": 10.700000000000003,
+        "conflictHours": 38
+      },
+      {
+        "a": "openaq:11579",
+        "b": "openaq:10780",
+        "overlappingHours": 1172,
+        "medianAbsDiff": 10.900000000000006,
+        "conflictHours": 68
+      },
+      {
+        "a": "openaq:11581",
+        "b": "openaq:11578",
+        "overlappingHours": 1147,
+        "medianAbsDiff": 8,
+        "conflictHours": 49
+      },
+      {
+        "a": "openaq:11578",
+        "b": "openaq:11579",
+        "overlappingHours": 1147,
+        "medianAbsDiff": 9.900000000000002,
+        "conflictHours": 63
+      },
+      {
+        "a": "openaq:11579",
+        "b": "openaq:12046",
+        "overlappingHours": 1143,
+        "medianAbsDiff": 10.699999999999996,
+        "conflictHours": 80
+      },
+      {
+        "a": "openaq:11581",
+        "b": "openaq:12046",
+        "overlappingHours": 1140,
+        "medianAbsDiff": 7.740000000000001,
+        "conflictHours": 58
+      },
+      {
+        "a": "openaq:11578",
+        "b": "openaq:10780",
+        "overlappingHours": 1100,
+        "medianAbsDiff": 8.000000000000004,
+        "conflictHours": 32
+      },
+      {
+        "a": "openaq:10780",
+        "b": "openaq:12046",
+        "overlappingHours": 1098,
+        "medianAbsDiff": 7.899999999999999,
+        "conflictHours": 45
+      },
+      {
+        "a": "openaq:11578",
+        "b": "openaq:12046",
+        "overlappingHours": 1076,
+        "medianAbsDiff": 4.62,
+        "conflictHours": 16
+      },
+      {
+        "a": "openaq:11581",
+        "b": "openaq:2586",
+        "overlappingHours": 1068,
+        "medianAbsDiff": 16.5,
+        "conflictHours": 239
+      },
+      {
+        "a": "openaq:11579",
+        "b": "openaq:2586",
+        "overlappingHours": 1063,
+        "medianAbsDiff": 15.500000000000004,
+        "conflictHours": 238
+      },
+      {
+        "a": "openaq:2586",
+        "b": "openaq:10780",
+        "overlappingHours": 1021,
+        "medianAbsDiff": 12.699999999999996,
+        "conflictHours": 189
+      },
+      {
+        "a": "openaq:2586",
+        "b": "openaq:12046",
+        "overlappingHours": 1004,
+        "medianAbsDiff": 11.5,
+        "conflictHours": 147
+      },
+      {
+        "a": "openaq:11578",
+        "b": "openaq:2586",
+        "overlappingHours": 999,
+        "medianAbsDiff": 11.100000000000001,
+        "conflictHours": 145
+      },
+      {
+        "a": "openaq:5655",
+        "b": "openaq:11579",
+        "overlappingHours": 901,
+        "medianAbsDiff": 22,
+        "conflictHours": 295
+      },
+      {
+        "a": "openaq:11581",
+        "b": "openaq:5655",
+        "overlappingHours": 900,
+        "medianAbsDiff": 21.099999999999994,
+        "conflictHours": 266
+      },
+      {
+        "a": "openaq:5655",
+        "b": "openaq:11578",
+        "overlappingHours": 878,
+        "medianAbsDiff": 18.900000000000002,
+        "conflictHours": 269
+      },
+      {
+        "a": "openaq:5655",
+        "b": "openaq:10780",
+        "overlappingHours": 873,
+        "medianAbsDiff": 14.900000000000002,
+        "conflictHours": 174
+      },
+      {
+        "a": "openaq:5655",
+        "b": "openaq:12046",
+        "overlappingHours": 869,
+        "medianAbsDiff": 20.200000000000003,
+        "conflictHours": 286
+      },
+      {
+        "a": "openaq:5655",
+        "b": "openaq:2586",
+        "overlappingHours": 806,
+        "medianAbsDiff": 13.200000000000003,
+        "conflictHours": 155
+      },
+      {
+        "a": "openaq:8558",
+        "b": "openaq:11581",
+        "overlappingHours": 267,
+        "medianAbsDiff": 6.600000000000001,
+        "conflictHours": 25
+      },
+      {
+        "a": "openaq:8558",
+        "b": "openaq:11579",
+        "overlappingHours": 267,
+        "medianAbsDiff": 11.200000000000003,
+        "conflictHours": 29
+      },
+      {
+        "a": "openaq:8558",
+        "b": "openaq:10780",
+        "overlappingHours": 261,
+        "medianAbsDiff": 20.4,
+        "conflictHours": 25
+      },
+      {
+        "a": "openaq:8558",
+        "b": "openaq:12046",
+        "overlappingHours": 250,
+        "medianAbsDiff": 8.5,
+        "conflictHours": 21
+      },
+      {
+        "a": "openaq:8558",
+        "b": "openaq:11578",
+        "overlappingHours": 213,
+        "medianAbsDiff": 7.099999999999994,
+        "conflictHours": 18
+      },
+      {
+        "a": "openaq:8558",
+        "b": "openaq:2586",
+        "overlappingHours": 182,
+        "medianAbsDiff": 12.799999999999997,
+        "conflictHours": 26
+      },
+      {
+        "a": "openaq:8558",
+        "b": "openaq:5655",
+        "overlappingHours": 166,
+        "medianAbsDiff": 31.4,
+        "conflictHours": 73
+      }
+    ],
+    "observationCount": 8287
+  },
+  "errors": [],
+  "apiRequests": 16,
+  "apiRetries": 0,
+  "apiFailures": [],
+  "summary": {
+    "locations": 15,
+    "pm25Sensors": 15,
+    "referenceSensors": 13,
+    "lowCostSensors": 2,
+    "unknownClassSensors": 0,
+    "live": 7,
+    "recent24h": 7,
+    "reporting7d": 7,
+    "reporting30d": 10,
+    "stale": 8,
+    "noReadings": 0,
+    "eligibleForValidation": 8
+  }
+}

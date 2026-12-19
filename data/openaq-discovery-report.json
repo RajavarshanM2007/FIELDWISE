@@ -1,0 +1,516 @@
+{
+  "generatedAtUtc": "2026-12-19T18:30:57.546Z",
+  "config": {
+    "grounds": [
+      {
+        "id": "VLR",
+        "name": "Vellore campus ground (placeholder coordinates)",
+        "lat": 12.9692,
+        "lon": 79.1559
+      }
+    ],
+    "radiiKm": [
+      1,
+      5,
+      10,
+      25
+    ],
+    "extraLocationIds": [
+      358451
+    ],
+    "historyDays": 30,
+    "thresholds": {
+      "liveHours": 3,
+      "recentHours": 24,
+      "weekHours": 168,
+      "monthHours": 720,
+      "minHoursPerSite": 48,
+      "siteClusterKm": 0.5,
+      "gapHours": 3,
+      "suitable": {
+        "sites": 3,
+        "alignedHours": 168,
+        "trainAligned": 72,
+        "testAligned": 48
+      },
+      "partial": {
+        "sites": 3,
+        "alignedHours": 48,
+        "testAligned": 12
+      }
+    }
+  },
+  "locationsDiscovered": 3,
+  "locationsWithoutPm25": [],
+  "locationsSkippedNoCoordinates": [],
+  "sensors": [
+    {
+      "key": "openaq:358451",
+      "locationId": 358451,
+      "locationName": "Vasanthapuram, Vellore - TNPCB",
+      "sensorId": 2028400,
+      "parameter": "pm25",
+      "units": "µg/m³",
+      "lat": 12.909494,
+      "lon": 79.131861,
+      "provider": "caaqm",
+      "owner": "Unknown Governmental Organization",
+      "country": "India",
+      "timezone": "Asia/Kolkata",
+      "isMonitor": true,
+      "isMobile": false,
+      "instruments": [
+        "Government Monitor"
+      ],
+      "instrumentClass": "reference",
+      "classBasis": "OpenAQ isMonitor=true (reference-grade per OpenAQ)",
+      "otherSensors": [
+        {
+          "parameter": "co",
+          "sensorId": 2028420,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no2",
+          "sensorId": 2028424,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "o3",
+          "sensorId": 2028396,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "pm10",
+          "sensorId": 2028421,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "so2",
+          "sensorId": 2028406,
+          "units": "µg/m³"
+        }
+      ],
+      "distancesKm": {
+        "VLR": 7.131849402913853
+      },
+      "nearestGroundId": "VLR",
+      "nearestKm": 7.131849402913853,
+      "foundWithinKm": {
+        "VLR": 10
+      },
+      "explicitlyInspected": true,
+      "inRange": true,
+      "datetimeFirstUtc": "2022-09-13T12:00:00Z",
+      "datetimeLastUtc": "2022-10-31T01:45:00Z",
+      "latest": {
+        "value": 62,
+        "units": "µg/m³",
+        "obsUtc": "2022-10-31T01:45:00.000Z",
+        "obsIst": "2022-10-31 07:15:00 IST",
+        "ageHours": 36256.765985,
+        "problem": null,
+        "retrievedAtUtc": "2026-12-19T18:30:57.546Z"
+      },
+      "has24h": false,
+      "has7d": false,
+      "has30d": false,
+      "status": "dormant",
+      "nativeCadenceMin": null,
+      "windows": [
+        {
+          "label": "recent",
+          "fromUtc": "2026-11-19T18:30:57.546Z",
+          "toUtc": "2026-12-19T18:30:57.546Z",
+          "records": 0,
+          "uniqueHours": 0,
+          "completeness": null,
+          "firstUtc": null,
+          "lastUtc": null,
+          "medianGapMin": null,
+          "gapCount": 0,
+          "longestGapHours": 0,
+          "gaps": [],
+          "duplicatesDropped": 0,
+          "conflictingDuplicates": 0,
+          "invalidTimestamps": 0,
+          "invalidValues": 0,
+          "unitMismatch": false,
+          "truncated": false,
+          "pages": 0,
+          "fetchError": null,
+          "skipped": "sensor has no data in this window (by its first/last dates)",
+          "qc": null,
+          "chunks": [],
+          "failedChunks": 0
+        }
+      ],
+      "validationEligible": false,
+      "ineligibleReason": "sensor has no data in this window (by its first/last dates)",
+      "notes": []
+    },
+    {
+      "key": "openaq:3409349",
+      "locationId": 3409349,
+      "locationName": "Vasanthapuram, Vellore - TNPCB",
+      "sensorId": 12237238,
+      "parameter": "pm25",
+      "units": "µg/m³",
+      "lat": 12.909494,
+      "lon": 79.131861,
+      "provider": "CPCB",
+      "owner": "Tamil Nadu Pollution Control Board",
+      "country": "India",
+      "timezone": "Asia/Kolkata",
+      "isMonitor": true,
+      "isMobile": false,
+      "instruments": [
+        "Government Monitor"
+      ],
+      "instrumentClass": "reference",
+      "classBasis": "OpenAQ isMonitor=true (reference-grade per OpenAQ)",
+      "otherSensors": [
+        {
+          "parameter": "co",
+          "sensorId": 12237233,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no",
+          "sensorId": 12237234,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no2",
+          "sensorId": 12237235,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "nox",
+          "sensorId": 14342169,
+          "units": "ppb"
+        },
+        {
+          "parameter": "o3",
+          "sensorId": 12237236,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "pm10",
+          "sensorId": 12237237,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "relativehumidity",
+          "sensorId": 12237239,
+          "units": "%"
+        },
+        {
+          "parameter": "so2",
+          "sensorId": 12237240,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "temperature",
+          "sensorId": 12237241,
+          "units": "c"
+        },
+        {
+          "parameter": "wind_direction",
+          "sensorId": 14342170,
+          "units": "deg"
+        },
+        {
+          "parameter": "wind_speed",
+          "sensorId": 14342171,
+          "units": "m/s"
+        }
+      ],
+      "distancesKm": {
+        "VLR": 7.131849402913853
+      },
+      "nearestGroundId": "VLR",
+      "nearestKm": 7.131849402913853,
+      "foundWithinKm": {
+        "VLR": 10
+      },
+      "explicitlyInspected": false,
+      "inRange": true,
+      "datetimeFirstUtc": "2025-02-18T20:15:00Z",
+      "datetimeLastUtc": "2025-12-09T06:30:00Z",
+      "latest": {
+        "value": 78,
+        "units": "µg/m³",
+        "obsUtc": "2025-12-09T06:30:00.000Z",
+        "obsIst": "2025-12-09 12:00:00 IST",
+        "ageHours": 9012.015985,
+        "problem": null,
+        "retrievedAtUtc": "2026-12-19T18:30:57.546Z"
+      },
+      "has24h": false,
+      "has7d": false,
+      "has30d": false,
+      "status": "dormant",
+      "nativeCadenceMin": null,
+      "windows": [
+        {
+          "label": "recent",
+          "fromUtc": "2026-11-19T18:30:57.546Z",
+          "toUtc": "2026-12-19T18:30:57.546Z",
+          "records": 0,
+          "uniqueHours": 0,
+          "completeness": null,
+          "firstUtc": null,
+          "lastUtc": null,
+          "medianGapMin": null,
+          "gapCount": 0,
+          "longestGapHours": 0,
+          "gaps": [],
+          "duplicatesDropped": 0,
+          "conflictingDuplicates": 0,
+          "invalidTimestamps": 0,
+          "invalidValues": 0,
+          "unitMismatch": false,
+          "truncated": false,
+          "pages": 0,
+          "fetchError": null,
+          "skipped": "sensor has no data in this window (by its first/last dates)",
+          "qc": null,
+          "chunks": [],
+          "failedChunks": 0
+        }
+      ],
+      "validationEligible": false,
+      "ineligibleReason": "sensor has no data in this window (by its first/last dates)",
+      "notes": []
+    },
+    {
+      "key": "openaq:3409351",
+      "locationId": 3409351,
+      "locationName": "VOC Nagar_SIPCOT, Ranipet - TNPCB",
+      "sensorId": 12237255,
+      "parameter": "pm25",
+      "units": "µg/m³",
+      "lat": 12.952707,
+      "lon": 79.30394,
+      "provider": "CPCB",
+      "owner": "Tamil Nadu Pollution Control Board",
+      "country": "India",
+      "timezone": "Asia/Kolkata",
+      "isMonitor": true,
+      "isMobile": false,
+      "instruments": [
+        "Government Monitor"
+      ],
+      "instrumentClass": "reference",
+      "classBasis": "OpenAQ isMonitor=true (reference-grade per OpenAQ)",
+      "otherSensors": [
+        {
+          "parameter": "co",
+          "sensorId": 12243943,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no",
+          "sensorId": 12237251,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "no2",
+          "sensorId": 12237252,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "nox",
+          "sensorId": 14342172,
+          "units": "ppb"
+        },
+        {
+          "parameter": "o3",
+          "sensorId": 12237253,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "pm10",
+          "sensorId": 12237254,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "relativehumidity",
+          "sensorId": 12237256,
+          "units": "%"
+        },
+        {
+          "parameter": "so2",
+          "sensorId": 12237257,
+          "units": "µg/m³"
+        },
+        {
+          "parameter": "temperature",
+          "sensorId": 12237258,
+          "units": "c"
+        },
+        {
+          "parameter": "wind_direction",
+          "sensorId": 14342173,
+          "units": "deg"
+        },
+        {
+          "parameter": "wind_speed",
+          "sensorId": 14342174,
+          "units": "m/s"
+        }
+      ],
+      "distancesKm": {
+        "VLR": 16.14642590085983
+      },
+      "nearestGroundId": "VLR",
+      "nearestKm": 16.14642590085983,
+      "foundWithinKm": {
+        "VLR": 25
+      },
+      "explicitlyInspected": false,
+      "inRange": true,
+      "datetimeFirstUtc": "2025-02-18T20:15:00Z",
+      "datetimeLastUtc": "2025-10-31T04:45:00Z",
+      "latest": {
+        "value": 47,
+        "units": "µg/m³",
+        "obsUtc": "2025-10-31T04:45:00.000Z",
+        "obsIst": "2025-10-31 10:15:00 IST",
+        "ageHours": 9949.765985,
+        "problem": null,
+        "retrievedAtUtc": "2026-12-19T18:30:57.546Z"
+      },
+      "has24h": false,
+      "has7d": false,
+      "has30d": false,
+      "status": "dormant",
+      "nativeCadenceMin": null,
+      "windows": [
+        {
+          "label": "recent",
+          "fromUtc": "2026-11-19T18:30:57.546Z",
+          "toUtc": "2026-12-19T18:30:57.546Z",
+          "records": 0,
+          "uniqueHours": 0,
+          "completeness": null,
+          "firstUtc": null,
+          "lastUtc": null,
+          "medianGapMin": null,
+          "gapCount": 0,
+          "longestGapHours": 0,
+          "gaps": [],
+          "duplicatesDropped": 0,
+          "conflictingDuplicates": 0,
+          "invalidTimestamps": 0,
+          "invalidValues": 0,
+          "unitMismatch": false,
+          "truncated": false,
+          "pages": 0,
+          "fetchError": null,
+          "skipped": "sensor has no data in this window (by its first/last dates)",
+          "qc": null,
+          "chunks": [],
+          "failedChunks": 0
+        }
+      ],
+      "validationEligible": false,
+      "ineligibleReason": "sensor has no data in this window (by its first/last dates)",
+      "notes": []
+    }
+  ],
+  "coverage": [
+    {
+      "groundId": "VLR",
+      "name": "Vellore campus ground (placeholder coordinates)",
+      "locationsByRadius": {
+        "1km": 0,
+        "5km": 0,
+        "10km": 2,
+        "25km": 3
+      },
+      "pm25SensorsByRadius": {
+        "1km": 0,
+        "5km": 0,
+        "10km": 2,
+        "25km": 3
+      },
+      "nearestPm25": {
+        "key": "openaq:358451",
+        "name": "Vasanthapuram, Vellore - TNPCB",
+        "km": 7.13
+      },
+      "nearestReporting24h": null
+    }
+  ],
+  "windows": [
+    {
+      "label": "recent",
+      "fromUtc": "2026-11-19T18:30:57.546Z",
+      "toUtc": "2026-12-19T18:30:57.546Z",
+      "assessment": {
+        "sparseSensors": 0,
+        "sensorsConsidered": 0,
+        "distinctSites": 0,
+        "alignedHours3": 0,
+        "alignedHours2": 0,
+        "spanDays": 0,
+        "trainAligned": 0,
+        "testAligned": 0,
+        "classification": "insufficient",
+        "reasons": [
+          "Only 0 geographically distinct site(s) have data; at least 3 are needed so each held-out site has 2 neighbours."
+        ]
+      },
+      "overlap": [],
+      "observationCount": 0
+    }
+  ],
+  "selectedWindow": {
+    "label": "recent",
+    "fromUtc": "2026-11-19T18:30:57.546Z",
+    "toUtc": "2026-12-19T18:30:57.546Z",
+    "assessment": {
+      "sparseSensors": 0,
+      "sensorsConsidered": 0,
+      "distinctSites": 0,
+      "alignedHours3": 0,
+      "alignedHours2": 0,
+      "spanDays": 0,
+      "trainAligned": 0,
+      "testAligned": 0,
+      "classification": "insufficient",
+      "reasons": [
+        "Only 0 geographically distinct site(s) have data; at least 3 are needed so each held-out site has 2 neighbours."
+      ]
+    },
+    "overlap": [],
+    "observationCount": 0
+  },
+  "errors": [],
+  "apiRequests": 4,
+  "apiRetries": 0,
+  "apiFailures": [],
+  "summary": {
+    "locations": 3,
+    "pm25Sensors": 3,
+    "referenceSensors": 3,
+    "lowCostSensors": 0,
+    "unknownClassSensors": 0,
+    "live": 0,
+    "recent24h": 0,
+    "reporting7d": 0,
+    "reporting30d": 0,
+    "stale": 3,
+    "noReadings": 0,
+    "eligibleForValidation": 0
+  },
+  "rawHourly": {},
+  "observationRows": 0,
+  "validation": {
+    "ran": false,
+    "note": "Not run: real data is insufficient for a leave-one-station-out backtest. No validation results exist.",
+    "headline": null
+  }
+}

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+cdk.out/
+data/history.json
+data/cache/
+.env
+.env.*
+!.env.example
+*.log
+*.zip
+
+# generated intermediates (regenerable with npm run spike)
+data/**/history.json
+data/**/cache/
+*.tsbuildinfo
+.DS_Store

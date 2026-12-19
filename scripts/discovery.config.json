@@ -1,0 +1,6 @@
+{
+  "extraLocationIds": [358451],
+  "radiiKm": [1, 5, 10, 25],
+  "historyDays": 30,
+  "maxExpandedWindows": 1
+}

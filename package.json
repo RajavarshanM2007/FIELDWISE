@@ -1,0 +1,29 @@
+{
+  "name": "fieldwise",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "workspaces": [
+    "engine",
+    "backend",
+    "web",
+    "infra"
+  ],
+  "scripts": {
+    "test": "npm test -w engine -w backend",
+    "typecheck": "npm run typecheck -w engine -w backend -w web",
+    "spike": "tsx scripts/spike.ts",
+    "validate": "tsx scripts/validate.ts",
+    "dev": "npm run dev -w web",
+    "build:web": "npm run build -w web",
+    "data": "tsx scripts/data.ts all",
+    "data:replay": "tsx scripts/data.ts replay",
+    "data:chennai": "tsx scripts/data.ts chennai",
+    "data:live": "tsx scripts/data.ts live"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
