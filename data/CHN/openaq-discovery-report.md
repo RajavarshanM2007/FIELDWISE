@@ -1,6 +1,6 @@
 # OpenAQ discovery report
 
-Generated 2026-12-19T18:37:53.906Z · 16 API request(s) · all numbers below come from OpenAQ API responses (no synthetic data).
+Generated 2026-12-19T19:23:32.358Z · 31 API request(s) · all numbers below come from OpenAQ API responses (no synthetic data).
 
 ## Verdict
 
@@ -15,17 +15,17 @@ Generated 2026-12-19T18:37:53.906Z · 16 API request(s) · all numbers below com
 |---|---|---|---|---|---|
 | US Diplomatic Post: Chennai (id 2461) | 0.87 km (CHN) | reference | 73.4 µg/m³ | 2016-11-09 16:30 UTC / 2016-11-09 22:00 IST (10.1 y ago) | dormant |
 | Ant Gradient (id 6552399) | 3.57 km (CHN) | low-cost | 116.5 µg/m³ | 2026-12-08 15:00 UTC / 2026-12-08 20:30 IST (11.2 d ago) | last-30d |
-| Arumbakkam, Chennai - TNPCB (id 11581) | 4.26 km (CHN) | reference | 71.0 µg/m³ | 2026-12-19 17:15 UTC / 2026-12-19 22:45 IST (1.4 h ago) | live |
+| Arumbakkam, Chennai - TNPCB (id 11581) | 4.26 km (CHN) | reference | 76.0 µg/m³ | 2026-12-19 18:00 UTC / 2026-12-19 23:30 IST (1.4 h ago) | live |
 | Chennai (id 8558) | 4.37 km (CHN) | reference | 43.0 µg/m³ | 2026-12-05 19:30 UTC / 2026-12-06 01:00 IST (14.0 d ago) | last-30d |
-| Velachery Res. Area, Chennai - CPCB (id 5655) | 6.19 km (CHN) | reference | 37.8 µg/m³ | 2026-12-19 17:30 UTC / 2026-12-19 23:00 IST (1.1 h ago) | live |
-| Royapuram, Chennai - TNPCB (id 11578) | 6.57 km (CHN) | reference | 49.6 µg/m³ | 2026-12-19 17:30 UTC / 2026-12-19 23:00 IST (1.1 h ago) | live |
+| Velachery Res. Area, Chennai - CPCB (id 5655) | 6.19 km (CHN) | reference | 37.8 µg/m³ | 2026-12-19 18:00 UTC / 2026-12-19 23:30 IST (1.4 h ago) | live |
+| Royapuram, Chennai - TNPCB (id 11578) | 6.57 km (CHN) | reference | 48.0 µg/m³ | 2026-12-19 18:00 UTC / 2026-12-19 23:30 IST (1.4 h ago) | live |
 | IIT (id 2549) | 7.63 km (CHN) | reference | 70.0 µg/m³ | 2018-02-22 03:45 UTC / 2018-02-22 09:15 IST (8.8 y ago) | dormant |
-| Kodungaiyur, Chennai - TNPCB (id 11579) | 7.69 km (CHN) | reference | 73.0 µg/m³ | 2026-12-19 17:15 UTC / 2026-12-19 22:45 IST (1.4 h ago) | live |
+| Kodungaiyur, Chennai - TNPCB (id 11579) | 7.69 km (CHN) | reference | 72.0 µg/m³ | 2026-12-19 18:00 UTC / 2026-12-19 23:30 IST (1.4 h ago) | live |
 | Chennai (id 6552300) | 7.82 km (CHN) | low-cost | 57.5 µg/m³ | 2026-12-05 07:00 UTC / 2026-12-05 12:30 IST (14.5 d ago) | last-30d |
 | Alandur Bus Depot (id 378) | 9.44 km (CHN) | reference | 111.7 µg/m³ | 2018-02-22 03:45 UTC / 2018-02-22 09:15 IST (8.8 y ago) | dormant |
-| Manali, Chennai - CPCB (id 2586) | 11.71 km (CHN) | reference | 34.5 µg/m³ | 2026-12-19 17:00 UTC / 2026-12-19 22:30 IST (1.6 h ago) | live |
-| Manali Village, Chennai - TNPCB (id 10780) | 11.84 km (CHN) | reference | 42.3 µg/m³ | 2026-12-19 17:15 UTC / 2026-12-19 22:45 IST (1.4 h ago) | live |
-| Perungudi, Chennai - TNPCB (id 12046) | 11.97 km (CHN) | reference | 59.4 µg/m³ | 2026-12-19 17:15 UTC / 2026-12-19 22:45 IST (1.4 h ago) | live |
+| Manali, Chennai - CPCB (id 2586) | 11.71 km (CHN) | reference | 34.3 µg/m³ | 2026-12-19 18:00 UTC / 2026-12-19 23:30 IST (1.4 h ago) | live |
+| Manali Village, Chennai - TNPCB (id 10780) | 11.84 km (CHN) | reference | 48.0 µg/m³ | 2026-12-19 18:00 UTC / 2026-12-19 23:30 IST (1.4 h ago) | live |
+| Perungudi, Chennai - TNPCB (id 12046) | 11.97 km (CHN) | reference | 55.8 µg/m³ | 2026-12-19 18:00 UTC / 2026-12-19 23:30 IST (1.4 h ago) | live |
 | Alandur Bus Depot, Chennai - CPCB (id 5558) | 22.72 km (CHN) | reference | 88.8 µg/m³ | 2022-10-31 01:45 UTC / 2022-10-31 07:15 IST (4.1 y ago) | dormant |
 | Alandur Bus Depot, Chennai - CPCB (id 3409319) | 22.72 km (CHN) | reference | 30.2 µg/m³ | 2025-12-02 11:00 UTC / 2025-12-02 16:30 IST (1.0 y ago) | dormant |
 

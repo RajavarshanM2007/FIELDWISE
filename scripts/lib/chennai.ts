@@ -78,7 +78,7 @@ export async function runChennaiValidation(api: OpenAQ, o: ChennaiOptions): Prom
     results,
     caveats: [
       'This is CHENNAI validation. It does not validate FIELDWISE in Vellore, where only two physical monitoring sites exist.',
-      'KNOWN LIMITATION (not corrected): the estimator weights each reading by an error that grows with the reading itself, which biases it LOW under multiplicative noise. A synthetic check with known truth gave −1 %, −5 % and −11 % bias at 10 %, 20 % and 30 % reading noise; the negative bias measured here is consistent with it. Consequence: the engine says GO somewhat too often (see wrongGo).',
+      'ESTIMATOR HISTORY: the first version weighted each reading by an error that grew with the reading itself, which biased it LOW (about −7.5 µg/m³ here; −1 %, −5 %, −11 % in a synthetic check at 10 %, 20 %, 30 % noise). The current default scales every error by one common level instead (weightBasis common). That fix was checked on an earlier window than this holdout, but this holdout is where the bias was first seen, so these numbers are not a blind test of it.',
       'Ground truth is another sensor reading, so errors include that sensor\'s own noise. Agreement with a held-out sensor is not evidence about health outcomes.',
       'Some Chennai station pairs are very close (< 1 km); short-distance performance is therefore optimistic. Read the distance-binned results, not only the overall numbers.',
       'The primary QC policy and the temporal split (70/30) were fixed before running; other policies are shown for comparison and were not used to select results.',

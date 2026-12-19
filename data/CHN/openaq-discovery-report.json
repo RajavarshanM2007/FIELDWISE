@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-19T18:37:53.906Z",
+  "generatedAtUtc": "2026-12-19T19:23:32.358Z",
   "config": {
     "grounds": [
       {
@@ -80,9 +80,9 @@
         "units": "µg/m³",
         "obsUtc": "2016-11-09T16:30:00.000Z",
         "obsIst": "2016-11-09 22:00:00 IST",
-        "ageHours": 88610.13164055556,
+        "ageHours": 88610.89232166667,
         "problem": null,
-        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+        "retrievedAtUtc": "2026-12-19T19:23:32.358Z"
       },
       "has24h": false,
       "has7d": false,
@@ -92,8 +92,8 @@
       "windows": [
         {
           "label": "recent",
-          "fromUtc": "2026-10-20T18:37:53.906Z",
-          "toUtc": "2026-12-19T18:37:53.906Z",
+          "fromUtc": "2026-10-20T19:23:32.358Z",
+          "toUtc": "2026-12-19T19:23:32.358Z",
           "records": 0,
           "uniqueHours": 0,
           "completeness": null,
@@ -159,9 +159,9 @@
         "units": "µg/m³",
         "obsUtc": "2026-12-05T19:30:00.000Z",
         "obsIst": "2026-12-06 01:00:00 IST",
-        "ageHours": 335.1316405555556,
+        "ageHours": 335.89232166666665,
         "problem": null,
-        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+        "retrievedAtUtc": "2026-12-19T19:23:32.358Z"
       },
       "has24h": false,
       "has7d": false,
@@ -171,8 +171,8 @@
       "windows": [
         {
           "label": "recent",
-          "fromUtc": "2026-10-20T18:37:53.906Z",
-          "toUtc": "2026-12-19T18:37:53.906Z",
+          "fromUtc": "2026-10-20T19:23:32.358Z",
+          "toUtc": "2026-12-19T19:23:32.358Z",
           "records": 277,
           "uniqueHours": 277,
           "completeness": 0.192,
@@ -343,15 +343,15 @@
       "explicitlyInspected": false,
       "inRange": true,
       "datetimeFirstUtc": "2020-11-08T12:00:00Z",
-      "datetimeLastUtc": "2026-12-19T16:15:00Z",
+      "datetimeLastUtc": "2026-12-19T18:00:00Z",
       "latest": {
-        "value": 71,
+        "value": 76,
         "units": "µg/m³",
-        "obsUtc": "2026-12-19T17:15:00.000Z",
-        "obsIst": "2026-12-19 22:45:00 IST",
-        "ageHours": 1.3816405555555555,
+        "obsUtc": "2026-12-19T18:00:00.000Z",
+        "obsIst": "2026-12-19 23:30:00 IST",
+        "ageHours": 1.3923216666666667,
         "problem": null,
-        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+        "retrievedAtUtc": "2026-12-19T19:23:32.358Z"
       },
       "has24h": true,
       "has7d": true,
@@ -361,8 +361,8 @@
       "windows": [
         {
           "label": "recent",
-          "fromUtc": "2026-10-20T18:37:53.906Z",
-          "toUtc": "2026-12-19T18:37:53.906Z",
+          "fromUtc": "2026-10-20T19:23:32.358Z",
+          "toUtc": "2026-12-19T19:23:32.358Z",
           "records": 1255,
           "uniqueHours": 1255,
           "completeness": 0.872,
@@ -531,9 +531,9 @@
         "units": "µg/m³",
         "obsUtc": "2026-12-08T15:00:00.000Z",
         "obsIst": "2026-12-08 20:30:00 IST",
-        "ageHours": 267.6316405555556,
+        "ageHours": 268.39232166666665,
         "problem": null,
-        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+        "retrievedAtUtc": "2026-12-19T19:23:32.358Z"
       },
       "has24h": false,
       "has7d": false,
@@ -543,8 +543,8 @@
       "windows": [
         {
           "label": "recent",
-          "fromUtc": "2026-10-20T18:37:53.906Z",
-          "toUtc": "2026-12-19T18:37:53.906Z",
+          "fromUtc": "2026-10-20T19:23:32.358Z",
+          "toUtc": "2026-12-19T19:23:32.358Z",
           "records": 1,
           "uniqueHours": 1,
           "completeness": 0.001,
@@ -660,9 +660,9 @@
         "units": "µg/m³",
         "obsUtc": "2018-02-22T03:45:00.000Z",
         "obsIst": "2018-02-22 09:15:00 IST",
-        "ageHours": 77342.88164055556,
+        "ageHours": 77343.64232166667,
         "problem": null,
-        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+        "retrievedAtUtc": "2026-12-19T19:23:32.358Z"
       },
       "has24h": false,
       "has7d": false,
@@ -672,8 +672,8 @@
       "windows": [
         {
           "label": "recent",
-          "fromUtc": "2026-10-20T18:37:53.906Z",
-          "toUtc": "2026-12-19T18:37:53.906Z",
+          "fromUtc": "2026-10-20T19:23:32.358Z",
+          "toUtc": "2026-12-19T19:23:32.358Z",
           "records": 0,
           "uniqueHours": 0,
           "completeness": null,
@@ -760,9 +760,9 @@
         "units": "µg/m³",
         "obsUtc": "2018-02-22T03:45:00.000Z",
         "obsIst": "2018-02-22 09:15:00 IST",
-        "ageHours": 77342.88164055556,
+        "ageHours": 77343.64232166667,
         "problem": null,
-        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+        "retrievedAtUtc": "2026-12-19T19:23:32.358Z"
       },
       "has24h": false,
       "has7d": false,
@@ -772,8 +772,8 @@
       "windows": [
         {
           "label": "recent",
-          "fromUtc": "2026-10-20T18:37:53.906Z",
-          "toUtc": "2026-12-19T18:37:53.906Z",
+          "fromUtc": "2026-10-20T19:23:32.358Z",
+          "toUtc": "2026-12-19T19:23:32.358Z",
           "records": 0,
           "uniqueHours": 0,
           "completeness": null,
@@ -889,15 +889,15 @@
       "explicitlyInspected": false,
       "inRange": true,
       "datetimeFirstUtc": "2018-03-09T05:30:00Z",
-      "datetimeLastUtc": "2026-12-19T16:30:00Z",
+      "datetimeLastUtc": "2026-12-19T18:00:00Z",
       "latest": {
-        "value": 37.82,
+        "value": 37.76,
         "units": "µg/m³",
-        "obsUtc": "2026-12-19T17:30:00.000Z",
-        "obsIst": "2026-12-19 23:00:00 IST",
-        "ageHours": 1.1316405555555555,
+        "obsUtc": "2026-12-19T18:00:00.000Z",
+        "obsIst": "2026-12-19 23:30:00 IST",
+        "ageHours": 1.3923216666666667,
         "problem": null,
-        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+        "retrievedAtUtc": "2026-12-19T19:23:32.358Z"
       },
       "has24h": true,
       "has7d": true,
@@ -907,8 +907,8 @@
       "windows": [
         {
           "label": "recent",
-          "fromUtc": "2026-10-20T18:37:53.906Z",
-          "toUtc": "2026-12-19T18:37:53.906Z",
+          "fromUtc": "2026-10-20T19:23:32.358Z",
+          "toUtc": "2026-12-19T19:23:32.358Z",
           "records": 938,
           "uniqueHours": 938,
           "completeness": 0.651,
@@ -1109,15 +1109,15 @@
       "explicitlyInspected": false,
       "inRange": true,
       "datetimeFirstUtc": "2020-11-08T14:00:00Z",
-      "datetimeLastUtc": "2026-12-19T16:30:00Z",
+      "datetimeLastUtc": "2026-12-19T18:00:00Z",
       "latest": {
-        "value": 49.6,
+        "value": 48,
         "units": "µg/m³",
-        "obsUtc": "2026-12-19T17:30:00.000Z",
-        "obsIst": "2026-12-19 23:00:00 IST",
-        "ageHours": 1.1316405555555555,
+        "obsUtc": "2026-12-19T18:00:00.000Z",
+        "obsIst": "2026-12-19 23:30:00 IST",
+        "ageHours": 1.3923216666666667,
         "problem": null,
-        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+        "retrievedAtUtc": "2026-12-19T19:23:32.358Z"
       },
       "has24h": true,
       "has7d": true,
@@ -1127,8 +1127,8 @@
       "windows": [
         {
           "label": "recent",
-          "fromUtc": "2026-10-20T18:37:53.906Z",
-          "toUtc": "2026-12-19T18:37:53.906Z",
+          "fromUtc": "2026-10-20T19:23:32.358Z",
+          "toUtc": "2026-12-19T19:23:32.358Z",
           "records": 1209,
           "uniqueHours": 1209,
           "completeness": 0.84,
@@ -1328,15 +1328,15 @@
       "explicitlyInspected": false,
       "inRange": true,
       "datetimeFirstUtc": "2020-11-08T14:00:00Z",
-      "datetimeLastUtc": "2026-12-19T16:15:00Z",
+      "datetimeLastUtc": "2026-12-19T18:00:00Z",
       "latest": {
-        "value": 73,
+        "value": 72,
         "units": "µg/m³",
-        "obsUtc": "2026-12-19T17:15:00.000Z",
-        "obsIst": "2026-12-19 22:45:00 IST",
-        "ageHours": 1.3816405555555555,
+        "obsUtc": "2026-12-19T18:00:00.000Z",
+        "obsIst": "2026-12-19 23:30:00 IST",
+        "ageHours": 1.3923216666666667,
         "problem": null,
-        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+        "retrievedAtUtc": "2026-12-19T19:23:32.358Z"
       },
       "has24h": true,
       "has7d": true,
@@ -1346,8 +1346,8 @@
       "windows": [
         {
           "label": "recent",
-          "fromUtc": "2026-10-20T18:37:53.906Z",
-          "toUtc": "2026-12-19T18:37:53.906Z",
+          "fromUtc": "2026-10-20T19:23:32.358Z",
+          "toUtc": "2026-12-19T19:23:32.358Z",
           "records": 1262,
           "uniqueHours": 1262,
           "completeness": 0.876,
@@ -1508,9 +1508,9 @@
         "units": "µg/m³",
         "obsUtc": "2026-12-05T07:00:00.000Z",
         "obsIst": "2026-12-05 12:30:00 IST",
-        "ageHours": 347.6316405555556,
+        "ageHours": 348.39232166666665,
         "problem": null,
-        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+        "retrievedAtUtc": "2026-12-19T19:23:32.358Z"
       },
       "has24h": false,
       "has7d": false,
@@ -1520,8 +1520,8 @@
       "windows": [
         {
           "label": "recent",
-          "fromUtc": "2026-10-20T18:37:53.906Z",
-          "toUtc": "2026-12-19T18:37:53.906Z",
+          "fromUtc": "2026-10-20T19:23:32.358Z",
+          "toUtc": "2026-12-19T19:23:32.358Z",
           "records": 9,
           "uniqueHours": 9,
           "completeness": 0.006,
@@ -1687,15 +1687,15 @@
       "explicitlyInspected": false,
       "inRange": true,
       "datetimeFirstUtc": "2017-02-18T22:00:00Z",
-      "datetimeLastUtc": "2026-12-19T16:00:00Z",
+      "datetimeLastUtc": "2026-12-19T18:00:00Z",
       "latest": {
-        "value": 34.46,
+        "value": 34.28,
         "units": "µg/m³",
-        "obsUtc": "2026-12-19T17:00:00.000Z",
-        "obsIst": "2026-12-19 22:30:00 IST",
-        "ageHours": 1.6316405555555555,
+        "obsUtc": "2026-12-19T18:00:00.000Z",
+        "obsIst": "2026-12-19 23:30:00 IST",
+        "ageHours": 1.3923216666666667,
         "problem": null,
-        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+        "retrievedAtUtc": "2026-12-19T19:23:32.358Z"
       },
       "has24h": true,
       "has7d": true,
@@ -1705,8 +1705,8 @@
       "windows": [
         {
           "label": "recent",
-          "fromUtc": "2026-10-20T18:37:53.906Z",
-          "toUtc": "2026-12-19T18:37:53.906Z",
+          "fromUtc": "2026-10-20T19:23:32.358Z",
+          "toUtc": "2026-12-19T19:23:32.358Z",
           "records": 1110,
           "uniqueHours": 1110,
           "completeness": 0.771,
@@ -1886,9 +1886,9 @@
         "units": "µg/m³",
         "obsUtc": "2022-10-31T01:45:00.000Z",
         "obsIst": "2022-10-31 07:15:00 IST",
-        "ageHours": 36256.881640555555,
+        "ageHours": 36257.642321666666,
         "problem": null,
-        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+        "retrievedAtUtc": "2026-12-19T19:23:32.358Z"
       },
       "has24h": false,
       "has7d": false,
@@ -1898,8 +1898,8 @@
       "windows": [
         {
           "label": "recent",
-          "fromUtc": "2026-10-20T18:37:53.906Z",
-          "toUtc": "2026-12-19T18:37:53.906Z",
+          "fromUtc": "2026-10-20T19:23:32.358Z",
+          "toUtc": "2026-12-19T19:23:32.358Z",
           "records": 0,
           "uniqueHours": 0,
           "completeness": null,
@@ -2015,15 +2015,15 @@
       "explicitlyInspected": false,
       "inRange": true,
       "datetimeFirstUtc": "2019-07-19T06:00:00Z",
-      "datetimeLastUtc": "2026-12-19T16:15:00Z",
+      "datetimeLastUtc": "2026-12-19T18:00:00Z",
       "latest": {
-        "value": 42.3,
+        "value": 48.03,
         "units": "µg/m³",
-        "obsUtc": "2026-12-19T17:15:00.000Z",
-        "obsIst": "2026-12-19 22:45:00 IST",
-        "ageHours": 1.3816405555555555,
+        "obsUtc": "2026-12-19T18:00:00.000Z",
+        "obsIst": "2026-12-19 23:30:00 IST",
+        "ageHours": 1.3923216666666667,
         "problem": null,
-        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+        "retrievedAtUtc": "2026-12-19T19:23:32.358Z"
       },
       "has24h": true,
       "has7d": true,
@@ -2033,8 +2033,8 @@
       "windows": [
         {
           "label": "recent",
-          "fromUtc": "2026-10-20T18:37:53.906Z",
-          "toUtc": "2026-12-19T18:37:53.906Z",
+          "fromUtc": "2026-10-20T19:23:32.358Z",
+          "toUtc": "2026-12-19T19:23:32.358Z",
           "records": 1223,
           "uniqueHours": 1223,
           "completeness": 0.849,
@@ -2235,15 +2235,15 @@
       "explicitlyInspected": false,
       "inRange": true,
       "datetimeFirstUtc": "2025-02-18T20:15:00Z",
-      "datetimeLastUtc": "2026-12-19T16:30:00Z",
+      "datetimeLastUtc": "2026-12-19T18:00:00Z",
       "latest": {
-        "value": 59.4,
+        "value": 55.8,
         "units": "µg/m³",
-        "obsUtc": "2026-12-19T17:15:00.000Z",
-        "obsIst": "2026-12-19 22:45:00 IST",
-        "ageHours": 1.3816405555555555,
+        "obsUtc": "2026-12-19T18:00:00.000Z",
+        "obsIst": "2026-12-19 23:30:00 IST",
+        "ageHours": 1.3923216666666667,
         "problem": null,
-        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+        "retrievedAtUtc": "2026-12-19T19:23:32.358Z"
       },
       "has24h": true,
       "has7d": true,
@@ -2253,8 +2253,8 @@
       "windows": [
         {
           "label": "recent",
-          "fromUtc": "2026-10-20T18:37:53.906Z",
-          "toUtc": "2026-12-19T18:37:53.906Z",
+          "fromUtc": "2026-10-20T19:23:32.358Z",
+          "toUtc": "2026-12-19T19:23:32.358Z",
           "records": 1214,
           "uniqueHours": 1214,
           "completeness": 0.843,
@@ -2461,9 +2461,9 @@
         "units": "µg/m³",
         "obsUtc": "2025-12-02T11:00:00.000Z",
         "obsIst": "2025-12-02 16:30:00 IST",
-        "ageHours": 9175.631640555555,
+        "ageHours": 9176.392321666666,
         "problem": null,
-        "retrievedAtUtc": "2026-12-19T18:37:53.906Z"
+        "retrievedAtUtc": "2026-12-19T19:23:32.358Z"
       },
       "has24h": false,
       "has7d": false,
@@ -2473,8 +2473,8 @@
       "windows": [
         {
           "label": "recent",
-          "fromUtc": "2026-10-20T18:37:53.906Z",
-          "toUtc": "2026-12-19T18:37:53.906Z",
+          "fromUtc": "2026-10-20T19:23:32.358Z",
+          "toUtc": "2026-12-19T19:23:32.358Z",
           "records": 0,
           "uniqueHours": 0,
           "completeness": null,
@@ -2534,8 +2534,8 @@
   "windows": [
     {
       "label": "recent",
-      "fromUtc": "2026-10-20T18:37:53.906Z",
-      "toUtc": "2026-12-19T18:37:53.906Z",
+      "fromUtc": "2026-10-20T19:23:32.358Z",
+      "toUtc": "2026-12-19T19:23:32.358Z",
       "assessment": {
         "sparseSensors": 2,
         "sensorsConsidered": 8,
@@ -2754,8 +2754,8 @@
   ],
   "selectedWindow": {
     "label": "recent",
-    "fromUtc": "2026-10-20T18:37:53.906Z",
-    "toUtc": "2026-12-19T18:37:53.906Z",
+    "fromUtc": "2026-10-20T19:23:32.358Z",
+    "toUtc": "2026-12-19T19:23:32.358Z",
     "assessment": {
       "sparseSensors": 2,
       "sensorsConsidered": 8,
@@ -2972,7 +2972,7 @@
     "observationCount": 8287
   },
   "errors": [],
-  "apiRequests": 16,
+  "apiRequests": 31,
   "apiRetries": 0,
   "apiFailures": [],
   "summary": {

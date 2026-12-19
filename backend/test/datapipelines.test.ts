@@ -92,7 +92,7 @@ describe('Chennai external validation', () => {
     const v = std.validation!;
     expect(v.test.fromIso > v.train.toIso || v.test.fromIso === v.train.toIso).toBe(true); // temporal holdout
     expect(v.calibratedParamsOnTest.metrics.mae).not.toBeNull(); expect(v.calibratedParamsOnTest.baselineMetrics.mae).not.toBeNull();
-    expect(o.caveats.join(' ')).toMatch(/does not validate FIELDWISE in Vellore/); expect(o.caveats.join(' ')).toMatch(/KNOWN LIMITATION/);
+    expect(o.caveats.join(' ')).toMatch(/does not validate FIELDWISE in Vellore/); expect(o.caveats.join(" ")).toMatch(/ESTIMATOR HISTORY/); expect(o.caveats.join(" ")).toMatch(/not a blind test/);
     expect(o.dataset.sensors).toHaveLength(5); expect(o.dataset.apiFailures).toEqual([]);
   }, 120_000);
 

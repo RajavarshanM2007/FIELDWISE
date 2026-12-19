@@ -8,8 +8,8 @@ A decision-robustness engine for outdoor practice planning — built for **WeMak
 
 ![status](https://img.shields.io/badge/status-hackathon%20prototype-orange) ![stack](https://img.shields.io/badge/React%20%2B%20TypeScript-AWS%20Serverless-0f766e) ![data](https://img.shields.io/badge/data-live%20%7C%20historical%20%7C%20validated%20%7C%20simulated-38bdf8)
 
-<!-- TODO: replace with a real screenshot or GIF of the app -->
-<img src="docs/screenshot.png" alt="FIELDWISE screenshot placeholder" width="820">
+
+<img src="docs/screenshot.png" alt="FIELDWISE home screen" width="820">
 
 </div>
 
@@ -92,4 +92,4 @@ FIELDWISE compares an *estimated* PM2.5 value with a threshold you choose. **It 
 Widen the calibration grid and fix interval under-coverage · forecast-aware windows · mobile alerts via Amazon SNS · portable-sensor check-ins feeding the value-of-information loop · other decisions with sparse, uneven evidence (field spraying, outdoor events)
 
 ## Credits
-Data: [OpenAQ](https://openaq.org) and its data providers (CPCB, TNPCB and others). Built with the assistance of **Claude Code** (Anthropic) for code generation and review; design decisions, testing and verification by the team.
+Data: [OpenAQ](https://openaq.org) and its data providers (CPCB, TNPCB and others). Typefaces Fraunces and Inter (SIL OFL, bundled locally via Fontsource). Built with the assistance of **Claude Code** (Anthropic) for code generation and review; design decisions, testing and verification by the team.

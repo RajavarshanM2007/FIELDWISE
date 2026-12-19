@@ -4,7 +4,8 @@ import type { Config, LiveGroundSnapshot, LiveSnapshot, ReplayDataset } from '@f
 import { API_URL, loadApiGround, loadChennaiValidation, loadLiveSnapshot, loadReplay, simulatedGrounds } from './lib/data';
 import type { GroundData } from './lib/data';
 import { fmtAge } from './lib/explain';
-import { ModeBadge, Section } from './components/ui';
+import { ModeBadge, Section, StateGlyph, Tabs, VERDICT_STYLE } from './components/ui';
+import Atmosphere from './components/Atmosphere';
 import Analysis from './components/Analysis';
 import ChennaiValidation from './components/ChennaiValidation';
 import { RegionalPanel, StationTable } from './components/Regional';
@@ -29,53 +30,79 @@ export default function App() {
   const pick = (m: ModeId) => { setMode(m); const u = new URL(location.href); u.searchParams.set('mode', m); history.replaceState(null, '', u); };
 
   return (
-    <div className="mx-auto max-w-6xl px-4 pb-16 pt-5">
-      <header className="flex flex-wrap items-center justify-between gap-3">
-        <div className="flex items-center gap-3">
-          <div className="logo grid h-11 w-11 place-items-center rounded-xl text-xl font-black text-white" aria-hidden>F</div>
-          <div><h1 className="text-xl font-extrabold leading-tight tracking-tight"><span className="brand">FIELDWISE</span> <span className="muted font-medium">· Clear Air Window</span></h1>
-            <p className="muted text-xs">Don't just trust the air-quality number. Trust the evidence behind it.</p></div>
+    <>
+      <Atmosphere />
+      <div className="mx-auto max-w-6xl px-5 pb-20 sm:px-8">
+        <header className="flex items-center justify-between gap-4 py-6">
+          <div className="flex items-center gap-3">
+            <LogoMark />
+            <div className="leading-tight"><div className="serif text-xl tracking-[.04em]">FIELDWISE</div><div className="muted text-[11px] tracking-[.18em] uppercase">Clear Air Window</div></div>
+          </div>
+          <label className="flex items-center gap-3 text-xs">
+            <span className="muted hidden sm:inline">Your PM2.5 line</span>
+            <span className="panel2 flex items-center gap-2 px-3 py-1.5">
+              <input type="number" min={5} max={300} value={threshold} onChange={(e) => setThreshold(Math.max(5, Math.min(300, Number(e.target.value) || 60)))} className="tnum w-14 bg-transparent text-right text-base" aria-label="PM2.5 threshold in micrograms per cubic metre" />
+              <span className="muted">µg/m³</span>
+            </span>
+          </label>
+        </header>
+
+        <section className="pb-10 pt-4 sm:pt-8" aria-label="What FIELDWISE does">
+          <div className="eyebrow fade-in">Evidence-first outdoor decision support</div>
+          <h1 className="hero-title fade-in mt-5 max-w-4xl">Don’t just trust the air-quality number. <em>Trust the evidence behind it.</em></h1>
+          <p className="muted fade-in mt-6 max-w-2xl text-base sm:text-lg">Air-quality apps show one figure — from a station that may be miles away, hours old, or contradicted by its neighbours. FIELDWISE weighs that evidence, says how fragile the call is, and abstains when it is not good enough.</p>
+          <p className="question fade-in mt-10">Is the evidence good enough to act on?</p>
+          <div className="mt-5 grid gap-px overflow-hidden rounded-lg sm:grid-cols-3" style={{ background: 'var(--line)' }}>
+            {(['GO', 'NO-GO', 'ABSTAIN'] as const).map((v, i) => (
+              <div key={v} className="state fade-in" style={{ ['--c' as string]: VERDICT_STYLE[v].color, background: 'rgba(8,16,34,.78)', animationDelay: `${i * 90}ms` }}>
+                <StateGlyph v={v} className="glyph" />
+                <div className="word">{v}</div>
+                <p className="muted mt-1 text-[13px]">{{ GO: 'The whole range of plausible PM2.5 sits below your line.', 'NO-GO': 'The whole range sits above it.', ABSTAIN: 'The range straddles the line, or the evidence is too thin, stale or far away to say.' }[v]}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <nav className="modes" aria-label="Data mode" role="tablist">
+          {MODES.map((m, i) => (
+            <button key={m.id} role="tab" aria-selected={mode === m.id} onClick={() => pick(m.id)} className="mode">
+              <span className="n">0{i + 1}</span>
+              <span className="t">{m.label.split(' — ')[0]}</span>
+              <span className="s">{m.label.split(' — ')[1] ?? ''}</span>
+            </button>
+          ))}
+        </nav>
+
+        <div key={mode} className="fade-in">
+          {mode === 'vellore-live' && <LiveMode key="v" groundId="VLR" cfg={cfg} vellore />}
+          {mode === 'vellore-replay' && <ReplayMode cfg={cfg} />}
+          {mode === 'chennai' && <ChennaiMode cfg={cfg} />}
+          {mode === 'simulated' && <SimulatedMode cfg={cfg} />}
         </div>
-        <label className="panel2 flex items-center gap-2 px-3 py-1.5 text-xs">
-          <span className="muted">PM2.5 line</span>
-          <input type="number" min={5} max={300} value={threshold} onChange={(e) => setThreshold(Math.max(5, Math.min(300, Number(e.target.value) || 60)))} className="w-14 rounded bg-black/30 px-1 py-0.5 text-right" aria-label="PM2.5 threshold in micrograms per cubic metre" />
-          <span className="muted">µg/m³</span>
-        </label>
-      </header>
+        <p className="muted mt-20 text-center text-[11px]">FIELDWISE · built for WeMakeDevs × AWS Winter Hacks 2026 · compares estimated PM2.5 with a line you choose; not medical advice.</p>
+      </div>
+    </>
+  );
+}
 
-      <section className="hero" aria-label="What FIELDWISE does">
-        <h2 className="text-2xl font-extrabold tracking-tight sm:text-3xl">Is the evidence good enough to <span className="brand">act on</span>?</h2>
-        <p className="muted mt-2 max-w-2xl text-sm">Most air-quality apps show a number. FIELDWISE shows whether the number deserves your trust: it decides, abstains when evidence is weak, finds the smallest change that would flip the call, and tells you which measurement to take next.</p>
-        <div className="mt-4 flex flex-wrap gap-2">
-          <span className="pill" style={{ color: 'var(--go)' }}><i />GO</span><span className="pill" style={{ color: 'var(--nogo)' }}><i />NO-GO</span><span className="pill" style={{ color: 'var(--abstain)' }}><i />ABSTAIN</span>
-          <span className="pill" style={{ color: '#38bdf8' }}>Flip analysis</span><span className="pill" style={{ color: '#c084fc' }}>Value of information</span><span className="pill" style={{ color: '#5eead4' }}>Every reading labelled live · historical · simulated</span>
-        </div>
-      </section>
-
-      <nav className="mt-5 flex gap-2 overflow-x-auto pb-1" aria-label="Data mode" role="tablist">
-        {MODES.map((m) => (
-          <button key={m.id} role="tab" aria-selected={mode === m.id} onClick={() => pick(m.id)} title={m.label}
-            className={`panel2 shrink-0 px-3 py-2 text-left text-xs font-medium ${mode === m.id ? 'tab-active' : ''}`} >
-            <span className="block text-[13px]">{m.label.split(' — ')[0]}</span><span className="muted block">{m.label.split(' — ')[1] ?? ''}</span>
-          </button>
-        ))}
-      </nav>
-
-      {mode === 'vellore-live' && <LiveMode key="v" groundId="VLR" cfg={cfg} vellore />}
-      {mode === 'vellore-replay' && <ReplayMode cfg={cfg} />}
-      {mode === 'chennai' && <ChennaiMode cfg={cfg} />}
-      {mode === 'simulated' && <SimulatedMode cfg={cfg} />}
-      <p className="muted mt-10 text-center text-[11px]">FIELDWISE · built for WeMakeDevs × AWS Winter Hacks 2026 · compares estimated PM2.5 with a line you choose; not medical advice.</p>
-    </div>
+function LogoMark() {
+  return (
+    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden>
+      <circle cx="20" cy="20" r="18.5" stroke="var(--accent)" strokeWidth="1.2" opacity=".7" />
+      <rect x="9" y="22" width="22" height="5" rx="2.5" fill="var(--accent)" opacity=".35" />
+      <rect x="14" y="22" width="12" height="5" rx="2.5" fill="var(--accent)" />
+      <line x1="23" y1="9" x2="23" y2="31" stroke="#eef4fb" strokeWidth="1.4" strokeDasharray="2.5 2.5" />
+      <circle cx="17" cy="14" r="1.6" fill="#eef4fb" /><circle cx="29" cy="15.5" r="1" fill="#eef4fb" opacity=".6" /><circle cx="12" cy="17.5" r="1" fill="#eef4fb" opacity=".6" />
+    </svg>
   );
 }
 
 function Note({ children, tone = 'muted' }: { children: React.ReactNode; tone?: 'muted' | 'warn' | 'sim' | 'info' }) {
-  const c = { muted: 'var(--line)', warn: 'var(--abstain)', sim: 'var(--sim)', info: '#38bdf8' }[tone];
-  return <div className="mt-4 rounded-xl border px-4 py-2 text-xs" style={{ borderColor: c, color: tone === 'muted' ? 'var(--muted)' : c }} role="note">{children}</div>;
+  const c = { muted: 'var(--line)', warn: 'var(--abstain)', sim: 'var(--sim)', info: 'var(--hist)' }[tone];
+  return <div className="mt-5 max-w-4xl py-1 pl-4 text-[13px] leading-relaxed" style={{ borderLeft: `2px solid ${c}`, color: 'rgba(238,244,251,.82)' }} role="note">{children}</div>;
 }
 const Missing = ({ what, cmd }: { what: string; cmd: string }) => (
-  <div className="panel mt-6 p-6 text-sm"><b>{what} has not been built yet.</b><p className="muted mt-1">Nothing is shown rather than anything invented. Build it from real OpenAQ data with <code>{cmd}</code> (needs <code>OPENAQ_API_KEY</code>), then reload.</p></div>
+  <div className="panel mt-8 p-6 text-sm"><b>{what} has not been built yet.</b><p className="muted mt-1">Nothing is shown rather than anything invented. Build it from real OpenAQ data with <code>{cmd}</code> (needs <code>OPENAQ_API_KEY</code>), then reload.</p></div>
 );
 
 // ---------------------------------------------------------------- 4. simulated
@@ -113,9 +140,9 @@ function ReplayMode({ cfg }: { cfg: Config }) {
         <Note tone="info"><b>HISTORICAL REPLAY — not live.</b> Real {ds.meta.periodFromUtc.slice(0, 10)} → {ds.meta.periodToUtc.slice(0, 10)} hourly records from {ds.sites.length} CPCB/TNPCB reference monitors, replayed with their real timestamps, gaps and outages. Nothing shown here is happening now.</Note>
         <Note tone="warn">Two physical sites are <b>not</b> enough for the three-site leave-one-station-out validation, so no validation is claimed for Vellore. The ground location is a placeholder ({ds.meta.ground.lat}, {ds.meta.ground.lon}), not a verified cricket-ground coordinate.</Note>
       </>}
-      above={<div className="mt-5"><ReplayControls ds={ds} t={t} setT={setT} timeline={timeline} cfg={cfg} /></div>}
-      below={
-        <Section title="Dataset, quality control and duplicate handling" hint="Counts reconcile: input = excluded + retained.">
+      aboveTitle="Time travel through 2025" above={<ReplayControls ds={ds} t={t} setT={setT} timeline={timeline} cfg={cfg} />}
+      belowTitle="Dataset, quality control and duplicate handling" below={
+        <Section title="Counts reconcile: input = excluded + retained">
           <table className="w-full text-left text-xs"><thead className="muted"><tr><th className="py-1">Site</th><th>Input</th><th>Retained</th><th>Excluded</th><th>Flagged kept</th><th>Reporting cadence</th></tr></thead>
             <tbody>{ds.sites.map((s) => { const c = qc[s.key] ?? {}; return <tr key={s.key} className="border-t border-white/5"><td className="py-1">{s.name}{s.mergedFrom.length ? <span className="muted"> (+{s.mergedFrom.length} duplicate record merged)</span> : ''}</td><td>{c.input}</td><td>{c.retained}</td><td>{c.excluded} {c.excludedBy ? `(${Object.entries(c.excludedBy).map(([k, v]) => `${k.replace('_', ' ')} ${v}`).join(', ')})` : ''}</td><td>{c.flaggedRetained}</td><td>{s.cadenceMin != null ? `~${s.cadenceMin} min (observed)` : 'unknown'}</td></tr>; })}</tbody></table>
           <ul className="muted mt-3 list-disc space-y-1 pl-5 text-xs">{ds.meta.notes.map((n) => <li key={n}>{n}</li>)}</ul>
@@ -157,8 +184,8 @@ function LiveMode({ groundId, cfg, vellore, demoGate }: { groundId: string; cfg:
   const local = g.stations.filter((s) => s.tier === 'local');
 
   const sourceToggle = API_URL ? (
-    <div className="panel2 mt-4 flex items-center gap-1 p-1 text-xs" role="group" aria-label="Evidence source">
-      {(['snapshot', 'api'] as const).map((s) => <button key={s} aria-pressed={source === s} onClick={() => setSource(s)} className="rounded-lg px-3 py-1.5 font-medium" style={source === s ? { background: 'var(--accent)', color: '#042f2e' } : undefined}>{s === 'snapshot' ? 'Snapshot file' : 'AWS API (DynamoDB)'}</button>)}
+    <div className="panel2 mt-6 inline-flex items-center gap-1 p-1 text-xs" role="group" aria-label="Evidence source">
+      {(['snapshot', 'api'] as const).map((s) => <button key={s} aria-pressed={source === s} onClick={() => setSource(s)} className="rounded-lg px-3 py-1.5 font-medium" style={source === s ? { background: 'var(--accent)', color: '#061226' } : undefined}>{s === 'snapshot' ? 'Snapshot file' : 'AWS API (DynamoDB)'}</button>)}
       {api && 'error' in api && <span className="px-2 text-red-300">API: {api.error}</span>}
     </div>
   ) : null;
@@ -184,7 +211,7 @@ function LiveMode({ groundId, cfg, vellore, demoGate }: { groundId: string; cfg:
       <div className="mt-5 space-y-5">{stations}{regional}</div>
     </>
   );
-  return <Analysis grounds={[gd]} modeKey={`live-${groundId}`} cfg={cfg} badge={badge} banner={banner} resetKey={useApi ? 'api' : 'snap'} below={<>{stations}{regional}</>} />;
+  return <Analysis grounds={[gd]} modeKey={`live-${groundId}`} cfg={cfg} badge={badge} banner={banner} resetKey={useApi ? 'api' : 'snap'} belowTitle="Local stations and regional context" belowOpen below={<>{stations}{regional}</>} />;
 }
 
 // ---------------------------------------------------------------- 3. chennai
@@ -195,9 +222,7 @@ function ChennaiMode({ cfg }: { cfg: Config }) {
   return (
     <>
       <Note tone="info"><b>This tab is Chennai, not Vellore.</b> Chennai has a dense CPCB/TNPCB monitoring network, so it is used to validate the method on real data and to demonstrate live multi-station operation. Chennai readings are never used for Vellore.</Note>
-      <div className="mt-4 flex gap-2" role="tablist">
-        {([['validation', 'External validation'], ['live', 'Live demo']] as const).map(([id, l]) => <button key={id} role="tab" aria-selected={tab === id} onClick={() => setTab(id)} className="panel2 px-3 py-1.5 text-xs font-medium" style={tab === id ? { borderColor: 'var(--accent)' } : undefined}>{l}</button>)}
-      </div>
+      <div className="mt-8"><Tabs label="Chennai views" value={tab} onChange={setTab} tabs={[{ id: 'validation', label: 'External validation' }, { id: 'live', label: 'Live demo' }]} /></div>
       {tab === 'validation' && (val === undefined ? <p className="muted mt-10 text-center">Loading…</p> : val ? <div className="mt-5"><ChennaiValidation data={val} /></div> : <Missing what="The Chennai validation" cmd="npm run data:chennai" />)}
       {tab === 'live' && <LiveMode key="c" groundId="CHN" cfg={cfg} demoGate />}
     </>
