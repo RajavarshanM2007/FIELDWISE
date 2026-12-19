@@ -18,10 +18,10 @@ export interface ModeBadgeSpec { kind: BadgeKind; text?: string }
  *   A decision · B estimate against the line · C timeline (replay only) · D sensor evidence · E flip analysis · F value of information · G data & methodology.
  * Every mode feeds it a different set of REAL or SIMULATED observations; the engine and the views are identical across modes.
  */
-export default function Analysis({ grounds, modeKey, cfg, badge, banner, above, below, resetKey, belowTitle, belowOpen, aboveTitle }: {
+export default function Analysis({ grounds, modeKey, cfg, badge, banner, above, below, resetKey, belowTitle, belowOpen, aboveTitle, footer }: {
   grounds: GroundData[]; modeKey: string; cfg: Config; badge: ModeBadgeSpec;
   banner?: React.ReactNode; above?: React.ReactNode; below?: React.ReactNode;
-  belowTitle?: string; belowOpen?: boolean; aboveTitle?: string;
+  belowTitle?: string; belowOpen?: boolean; aboveTitle?: string; footer?: React.ReactNode;
   /** when this changes, any what-if edits are cleared (e.g. when replay time moves) */ resetKey?: string | number;
 }) {
   const [evTab, setEvTab] = useState<'readings' | 'lab' | 'map'>('readings');
@@ -146,6 +146,7 @@ export default function Analysis({ grounds, modeKey, cfg, badge, banner, above, 
           <Disclosure title={belowTitle ?? 'Show the data and quality-control details'} defaultOpen={belowOpen}><div className="space-y-5">{below}</div></Disclosure>
         </Chapter>
       )}
+      {footer}
       <footer className="muted mt-14 text-center text-[11px]">Mean {fmt(est.mean)} · conflict ×{fmt(est.inflation, 1)} · an estimate compares PM2.5 with a threshold, nothing more</footer>
     </>
   );

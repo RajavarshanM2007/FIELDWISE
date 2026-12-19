@@ -4,11 +4,11 @@ import type { Config, LiveGroundSnapshot, LiveSnapshot, ReplayDataset } from '@f
 import { API_URL, loadApiGround, loadChennaiValidation, loadLiveSnapshot, loadReplay, simulatedGrounds } from './lib/data';
 import type { GroundData } from './lib/data';
 import { fmtAge } from './lib/explain';
-import { ModeBadge, Section, StateGlyph, Tabs, VERDICT_STYLE } from './components/ui';
+import { Chapter, ModeBadge, Section, StateGlyph, Tabs, VERDICT_STYLE } from './components/ui';
 import Atmosphere from './components/Atmosphere';
 import Analysis from './components/Analysis';
 import ChennaiValidation from './components/ChennaiValidation';
-import { RegionalPanel, StationTable } from './components/Regional';
+import { RegionalContext } from './components/Regional';
 import ReplayControls from './components/ReplayControls';
 
 type ModeId = 'vellore-live' | 'vellore-replay' | 'chennai' | 'simulated';
@@ -181,7 +181,6 @@ function LiveMode({ groundId, cfg, vellore, demoGate }: { groundId: string; cfg:
   const badge = status.state === 'live' ? { kind: 'LIVE' as const, text: `freshest ${fmtAge((status.freshestAgeHours ?? 0) * 60)} old` }
     : status.state === 'stale' ? { kind: 'STALE' as const, text: 'no fresh local data' } : { kind: 'NO DATA' as const, text: 'no local readings' };
   const retrievedMs = Date.parse(snap.retrievedAtUtc);
-  const local = g.stations.filter((s) => s.tier === 'local');
 
   const sourceToggle = API_URL ? (
     <div className="panel2 mt-6 inline-flex items-center gap-1 p-1 text-xs" role="group" aria-label="Evidence source">
@@ -201,17 +200,20 @@ function LiveMode({ groundId, cfg, vellore, demoGate }: { groundId: string; cfg:
       {vellore && <Note tone="warn">The Vellore ground coordinates ({g.ground.lat}, {g.ground.lon}) are a <b>placeholder</b>, not a verified cricket-ground location; edit <code>infra/grounds.json</code>. Only stations within 25 km count as local evidence. Regional stations are shown below for context and are never used as Vellore readings.</Note>}
     </>
   );
-  const stations = <Section title="Local stations (≤ 25 km)" hint="Measurement time, not retrieval time."><StationTable stations={local} nowMs={now} title="" /></Section>;
-  const regional = <Section title="Regional context" hint="Not decision evidence."><RegionalPanel g={g} nowMs={now} /></Section>;
+  const context = (
+    <Chapter no="G" title="Stations around this ground" hint="Where every station is and what it last reported — with the measurement time, never the retrieval time. Only local stations can ever be evidence; regional and distant ones are context.">
+      <RegionalContext g={g} nowMs={now} maxAgeMin={cfg.maxAgeMin} />
+    </Chapter>
+  );
 
   if (locked) return (
     <>
       {banner}
       <div className="panel mt-5 p-6"><ModeBadge kind="STALE" /><h2 className="mt-3 text-lg font-bold">Live demo unavailable right now</h2><p className="muted mt-1 text-sm">A live demonstration is only enabled when a fresh API check confirms a local observation newer than 3 hours. {status.reason}</p><p className="muted mt-1 text-xs">Refresh with <code>npm run data:live</code>.</p></div>
-      <div className="mt-5 space-y-5">{stations}{regional}</div>
+      {context}
     </>
   );
-  return <Analysis grounds={[gd]} modeKey={`live-${groundId}`} cfg={cfg} badge={badge} banner={banner} resetKey={useApi ? 'api' : 'snap'} belowTitle="Local stations and regional context" belowOpen below={<>{stations}{regional}</>} />;
+  return <Analysis grounds={[gd]} modeKey={`live-${groundId}`} cfg={cfg} badge={badge} banner={banner} resetKey={useApi ? 'api' : 'snap'} footer={context} />;
 }
 
 // ---------------------------------------------------------------- 3. chennai

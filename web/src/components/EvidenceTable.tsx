@@ -18,7 +18,7 @@ export default function EvidenceTable({ est, cfg }: { est: Estimate; cfg: Config
   const maxW = Math.max(0.0001, ...est.used.map((u) => u.weight));
   return (
     <div>
-      <div className="ev-row !border-t-0 !py-2 max-sm:hidden" aria-hidden>
+      <div className="ev-row hdr !border-t-0 !py-2" aria-hidden>
         {['Sensor', 'PM2.5', 'Weight in the estimate', 'Age · distance'].map((h) => <span key={h} className="eyebrow !text-[.62rem]" style={{ color: 'var(--faint)' }}>{h}</span>)}
       </div>
       {est.used.map((u) => (

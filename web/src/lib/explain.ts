@@ -1,7 +1,13 @@
 import type { Config, Evaluation, FlipReport } from '@fieldwise/engine';
 
 export const fmt = (n: number | null | undefined, d = 0) => (n == null || !Number.isFinite(n) ? '—' : n.toFixed(d));
-export const fmtAge = (min: number) => (min < 90 ? `${Math.round(min)} min` : `${(min / 60).toFixed(1)} h`);
+export const fmtAge = (min: number) => {
+  if (min < 90) return `${Math.round(min)} min`;
+  const h = min / 60;
+  if (h < 48) return `${h.toFixed(1)} h`;
+  const d = h / 24;
+  return d < 730 ? `${Math.round(d)} days` : `${(d / 365).toFixed(1)} years`;
+};
 export const fmtDur = fmtAge;
 
 /** Deterministic plain-language explanation built only from engine outputs (no generative model involved). */

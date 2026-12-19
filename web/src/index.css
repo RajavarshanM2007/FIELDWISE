@@ -108,7 +108,7 @@ details > summary::-webkit-details-marker { display: none; }
 .ev-row.off { opacity: .6; }
 .wbar { height: 6px; border-radius: 3px; background: rgba(150, 185, 230, .14); overflow: hidden; }
 .wbar > i { display: block; height: 100%; background: var(--accent); border-radius: 3px; transition: width .5s cubic-bezier(.2, .8, .2, 1); }
-@media (max-width: 720px) { .ev-row { grid-template-columns: 1fr 1fr; } .ev-row > :first-child { grid-column: 1 / -1; } }
+@media (max-width: 720px) { .ev-row.hdr { display: none; } .ev-row { grid-template-columns: 1fr 1fr; } .ev-row > :first-child { grid-column: 1 / -1; } }
 
 /* timeline */
 .tl-btn { padding: .5rem .9rem; border-radius: 8px; border: 1px solid var(--line); background: var(--panel2); font-size: .82rem; color: var(--text); transition: border-color .2s, background .2s; }
