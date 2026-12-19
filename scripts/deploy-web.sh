@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# FALLBACK ONLY. The intended path is Amplify connected to GitHub (see docs/DEPLOYMENT.md, step 5), which uses ./amplify.yml.
 # Manual AWS Amplify Hosting deployment of the built web app (no Git connection needed).
 # Usage:  API_URL=https://xxxx.execute-api.<region>.amazonaws.com ./scripts/deploy-web.sh
 # Requires AWS credentials (`aws login` or `aws configure`). First run creates the Amplify app; later runs reuse it.

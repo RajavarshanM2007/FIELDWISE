@@ -35,12 +35,20 @@ export class MemoryStore implements Store {
 const day = 86400;
 export class DynamoStore implements Store {
   // doc client is injected so this file imports no AWS SDK at module load (keeps unit tests light)
-  constructor(private doc: { send(cmd: any): Promise<any> }, private cmds: { Put: any; Query: any; BatchWrite: any }, private table: string) {}
+  constructor(private doc: { send(cmd: any): Promise<any> }, private cmds: { Put: any; Query: any; BatchWrite: any }, private table: string, private sleep: (ms: number) => Promise<void> = (ms) => new Promise((r) => setTimeout(r, ms))) {}
   private ttl(sec: number) { return Math.floor(Date.now() / 1000) + sec; }
   async putObservations(obs: Observation[]) {
     for (let i = 0; i < obs.length; i += 25) {
       const chunk = obs.slice(i, i + 25).map((o) => ({ PutRequest: { Item: { PK: `STATION#${o.stationId}`, SK: `OBS#${o.timestamp}`, ttl: this.ttl(14 * day), ...o } } }));
-      await this.doc.send(new this.cmds.BatchWrite({ RequestItems: { [this.table]: chunk } }));
+      let pending: any[] = chunk;
+      for (let attempt = 0; pending.length; attempt++) {
+        const r = await this.doc.send(new this.cmds.BatchWrite({ RequestItems: { [this.table]: pending } }));
+        pending = r?.UnprocessedItems?.[this.table] ?? [];
+        if (pending.length) {
+          if (attempt >= 6) throw new Error(`DynamoDB left ${pending.length} item(s) unprocessed after retries`);
+          await this.sleep(100 * 2 ** attempt); // throttled: back off, then resend only what was not written
+        }
+      }
     }
   }
   async linkStation(g: string, s: string) {

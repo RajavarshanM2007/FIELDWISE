@@ -7,7 +7,7 @@
 npm install
 npm run demo          # local API on :8787 + web app on :5173 (the web app is pointed at the local API)
 ```
-Open http://localhost:5173. In **Vellore Live** and **Chennai** use the *AWS API (DynamoDB)* source toggle to read from the local API instead of the shipped snapshot. (The toggle label refers to the architecture being emulated; with `npm run demo` it is served locally.)
+Open http://localhost:5173. In **Vellore Live** and **Chennai** the app reads from the local API by default (`npm run demo` sets `VITE_API_URL`). The source switch is labelled **"Local API (emulation, not AWS)"** — the API reports where it runs, so the label only says "AWS Lambda + DynamoDB" when it really is. If the API is unreachable the app says so and falls back to the bundled snapshot.
 
 For a live ingest instead of the bundled snapshot (a free OpenAQ key, read inside the process, never printed):
 ```powershell

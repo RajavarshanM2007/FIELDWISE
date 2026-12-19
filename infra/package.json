@@ -3,7 +3,22 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "scripts": { "synth": "cdk synth", "deploy": "cdk deploy", "diff": "cdk diff", "destroy": "cdk destroy" },
-  "dependencies": { "aws-cdk-lib": "^2.170.0", "constructs": "^10.4.0" },
-  "devDependencies": { "aws-cdk": "^2.1000.0", "esbuild": "^0.24.0", "@types/node": "^22.0.0" }
+  "scripts": {
+    "synth": "cdk synth",
+    "deploy": "cdk deploy",
+    "diff": "cdk diff",
+    "destroy": "cdk destroy",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.170.0",
+    "constructs": "^10.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "aws-cdk": "^2.1000.0",
+    "esbuild": "^0.24.0",
+    "yaml": "^2.9.1"
+  }
 }

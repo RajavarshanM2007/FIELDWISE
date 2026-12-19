@@ -1,6 +1,7 @@
 import { useDeferredValue, useEffect, useMemo, useState } from 'react';
 import { evidenceAt, liveStatus, localEvidence, verdictTimeline, withConfig } from '@fieldwise/engine';
 import type { Config, LiveGroundSnapshot, LiveSnapshot, ReplayDataset } from '@fieldwise/engine';
+import type { ApiRuntime } from './lib/data';
 import { API_URL, loadApiGround, loadChennaiValidation, loadLiveSnapshot, loadReplay, simulatedGrounds } from './lib/data';
 import type { GroundData } from './lib/data';
 import { fmtAge } from './lib/explain';
@@ -163,19 +164,24 @@ function LiveMode({ groundId, cfg, vellore, demoGate }: { groundId: string; cfg:
   const now = useNow();
   const [val, setVal] = useState<any | null>(null);
   useEffect(() => { if (demoGate) loadChennaiValidation().then((r) => setVal(r.data)); }, [demoGate]);
-  const [source, setSource] = useState<'snapshot' | 'api'>('snapshot');
-  const [api, setApi] = useState<{ snap: LiveGroundSnapshot; nowMs: number } | { error: string } | null>(null);
+  // with VITE_API_URL set (production build on Amplify, or `npm run demo`) the live view reads the API first; the bundled snapshot is the visible fallback
+  const [source, setSource] = useState<'snapshot' | 'api'>(API_URL ? 'api' : 'snapshot');
+  const [api, setApi] = useState<{ snap: LiveGroundSnapshot; nowMs: number; runtime: ApiRuntime } | { error: string } | null>(null);
   const snapG = snap?.grounds.find((g) => g.ground.id === groundId);
   useEffect(() => {
     if (source !== 'api' || !snapG) return;
-    loadApiGround(snapG.ground).then((r) => setApi('error' in r ? r : { snap: r.snap, nowMs: r.serverTimeMs }));
+    loadApiGround(snapG.ground).then((r) => setApi('error' in r ? r : { snap: r.snap, nowMs: r.serverTimeMs, runtime: r.runtime }));
   }, [source, snapG]);
 
   if (snap === undefined) return <p className="muted mt-10 text-center">Loading…</p>;
   if (!snap || !snapG) return <Missing what="The live snapshot" cmd="npm run data:live" />;
 
-  const useApi = source === 'api' && api && !('error' in api);
-  const g: LiveGroundSnapshot = useApi ? (api as { snap: LiveGroundSnapshot }).snap : snapG;
+  const useApi = source === 'api' && !!api && !('error' in api);
+  const apiOk = useApi ? (api as { snap: LiveGroundSnapshot; runtime: ApiRuntime }) : null;
+  // API stations are local by construction (the ingest radius is 25 km). Regional/distant CONTEXT still comes from the bundled snapshot, and is labelled as such.
+  const g: LiveGroundSnapshot = apiOk ? { ...apiOk.snap, stations: [...apiOk.snap.stations, ...snapG.stations.filter((s) => s.tier !== 'local')] } : snapG;
+  const runtimeLabel = (r: ApiRuntime | undefined) => (r === 'aws-lambda' ? 'AWS Lambda + DynamoDB' : r === 'local-emulation' ? 'Local API (emulation, not AWS)' : 'Server API');
+  const apiState = api && 'error' in api ? 'down' : api ? 'ok' : source === 'api' ? 'loading' : 'off';
   const status = liveStatus(g, now);
   const gd: GroundData = { ground: { id: g.ground.id, name: g.ground.name, lat: g.ground.lat, lon: g.ground.lon }, observations: localEvidence(g), nowMs: now };
   const badge = status.state === 'live' ? { kind: 'LIVE' as const, text: `freshest ${fmtAge((status.freshestAgeHours ?? 0) * 60)} old` }
@@ -184,8 +190,9 @@ function LiveMode({ groundId, cfg, vellore, demoGate }: { groundId: string; cfg:
 
   const sourceToggle = API_URL ? (
     <div className="panel2 mt-6 inline-flex items-center gap-1 p-1 text-xs" role="group" aria-label="Evidence source">
-      {(['snapshot', 'api'] as const).map((s) => <button key={s} aria-pressed={source === s} onClick={() => setSource(s)} className="rounded-lg px-3 py-1.5 font-medium" style={source === s ? { background: 'var(--accent)', color: '#061226' } : undefined}>{s === 'snapshot' ? 'Snapshot file' : 'AWS API (DynamoDB)'}</button>)}
-      {api && 'error' in api && <span className="px-2 text-red-300">API: {api.error}</span>}
+      {(['snapshot', 'api'] as const).map((s) => <button key={s} aria-pressed={source === s} onClick={() => setSource(s)} className="rounded-lg px-3 py-1.5 font-medium" style={source === s ? { background: 'var(--accent)', color: '#061226' } : undefined}>{s === 'snapshot' ? 'Bundled snapshot' : runtimeLabel(apiOk?.runtime)}</button>)}
+      {api && 'error' in api && <span className="px-2" style={{ color: 'var(--abstain)' }}>API unreachable ({api.error}) — showing the bundled snapshot instead</span>}
+      {apiState === 'loading' && <span className="muted px-2">contacting API…</span>}
     </div>
   ) : null;
 
@@ -194,7 +201,7 @@ function LiveMode({ groundId, cfg, vellore, demoGate }: { groundId: string; cfg:
     <>
       {sourceToggle}
       <Note tone={status.state === 'live' ? 'info' : 'warn'}>
-        <b>{status.state === 'live' ? 'LIVE — confirmed by observation timestamps.' : 'NOT LIVE.'}</b> {status.reason} Snapshot retrieved {snap.retrievedAtUtc.slice(0, 16).replace('T', ' ')} UTC ({fmtAge((now - retrievedMs) / 60000)} ago) — retrieval time is never used as measurement time.
+        <b>{status.state === 'live' ? 'LIVE — confirmed by observation timestamps.' : 'NOT LIVE.'}</b> {status.reason} {apiOk ? <>Evidence read from <b>{runtimeLabel(apiOk.runtime)}</b>; each reading keeps the time it was <i>measured</i>, not when it was ingested. Regional and distant context below is from the bundled snapshot retrieved {snap.retrievedAtUtc.slice(0, 16).replace('T', ' ')} UTC.</> : <>Snapshot retrieved {snap.retrievedAtUtc.slice(0, 16).replace('T', ' ')} UTC ({fmtAge((now - retrievedMs) / 60000)} ago) — retrieval time is never used as measurement time.</>}
       </Note>
       {demoGate && (() => { const c = val?.results?.find((r: any) => r.policy === val.primaryPolicy)?.validation?.calibratedParamsOnTest; return c ? <Note tone="warn">On the real Chennai validation (see the other tab) this estimator ran <b>{Math.abs(c.metrics.bias).toFixed(1)} µg/m³ {c.metrics.bias < 0 ? 'low' : 'high'}</b> on average and its nominal 95% interval covered the held-out reading <b>{Math.round(100 * c.metrics.coverage)}%</b> of the time. Treat a GO close to the line with extra caution.</Note> : null; })()}
       {vellore && <Note tone="warn">The Vellore ground coordinates ({g.ground.lat}, {g.ground.lon}) are a <b>placeholder</b>, not a verified cricket-ground location; edit <code>infra/grounds.json</code>. Only stations within 25 km count as local evidence. Regional stations are shown below for context and are never used as Vellore readings.</Note>}

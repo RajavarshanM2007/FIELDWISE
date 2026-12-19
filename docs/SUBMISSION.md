@@ -12,16 +12,8 @@
 - [ ] Publish write-up (text below) where the rules require (likely AWS Builder Center)
 - [ ] Acknowledge AI tools (text below)
 
-## Deploy (≈ 20 min once credentials work) — not yet run from the authoring environment
-```bash
-aws login                                   # or: aws configure
-aws ssm put-parameter --name /fieldwise/openaq-api-key --type SecureString --value "<your OpenAQ key>"
-cd infra && npx cdk bootstrap && npx cdk deploy      # note the ApiUrl output; grounds VLR and CHN are ingested every 30 min
-aws lambda invoke --function-name <IngestFunctionName output> out.json && cat out.json   # seed data now
-curl <ApiUrl>/grounds                                 # should list VLR and CHN
-cd .. && API_URL=<ApiUrl> ./scripts/deploy-web.sh     # Amplify Hosting
-```
-Then set `VITE_API_URL=<ApiUrl>` (the deploy script does this for the Amplify build); the Live tabs then show an **AWS API (DynamoDB)** source toggle. Check CloudWatch logs of the ingest function: the per-ground summary shows stations found / stored / errors. **If it errors, fix it before recording** — the OpenAQ client has been run against the real API for discovery, history and latest readings, but the Lambda/DynamoDB path has not been deployed yet.
+## Deploy — not yet run
+The complete, ordered, cost-annotated procedure (EventBridge → Lambda → DynamoDB + Amplify from GitHub) is in **[docs/DEPLOYMENT.md](DEPLOYMENT.md)**. Nothing has been deployed. The video must show real AWS, so deployment (and fixing whatever the first deploy reveals) is the critical path — but read the cost section first.
 
 ## What data you can honestly show
 | Mode | Data | What you may say |

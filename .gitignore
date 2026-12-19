@@ -14,3 +14,6 @@ data/**/history.json
 data/**/cache/
 *.tsbuildinfo
 .DS_Store
+
+# npm cache used by the Amplify build
+.npm/

@@ -83,7 +83,7 @@ Edit `infra/grounds.json` to set your real ground coordinates. Deployment (AWS C
 ```bash
 npm run demo     # local API (emulating API Gateway + Lambda + DynamoDB + EventBridge) + web app
 ```
-See [docs/LOCAL_DEMO.md](docs/LOCAL_DEMO.md). This is local emulation, **not** an AWS deployment.
+See [docs/LOCAL_DEMO.md](docs/LOCAL_DEMO.md). This is local emulation, **not** an AWS deployment. The AWS deployment (EventBridge, Lambda, DynamoDB, Amplify) is fully prepared and tested locally but **not yet deployed**: see [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md), including its cost section.
 
 ## ⚠️ Disclaimer
 FIELDWISE compares an *estimated* PM2.5 value with a threshold you choose. **It is not medical advice and does not determine whether conditions are safe.** Its uncertainty ranges are model-based and are only as trustworthy as the validation behind them. Simulated data are clearly labelled and are not real measurements.

@@ -24,7 +24,9 @@ export const loadLiveSnapshot = () => fetchJson<LiveSnapshot>('/live-snapshot.js
 export const loadChennaiValidation = () => fetchJson<any>('/validation-chennai.json');
 
 /** Live evidence for one ground from the AWS API (DynamoDB-backed), converted to the same shape as a snapshot ground. */
-export async function loadApiGround(ground: GroundMeta): Promise<{ snap: LiveGroundSnapshot; serverTimeMs: number } | { error: string }> {
+/** Where the API says it is running: 'aws-lambda' on AWS, 'local-emulation' for `npm run demo`. */
+export type ApiRuntime = 'aws-lambda' | 'local-emulation' | null;
+export async function loadApiGround(ground: GroundMeta): Promise<{ snap: LiveGroundSnapshot; serverTimeMs: number; runtime: ApiRuntime } | { error: string }> {
   if (!API_URL) return { error: 'VITE_API_URL is not set' };
   try {
     const r = await fetch(`${API_URL}/grounds/${encodeURIComponent(ground.id)}/evidence`);
@@ -33,6 +35,7 @@ export async function loadApiGround(ground: GroundMeta): Promise<{ snap: LiveGro
     const obs = (j.observations ?? []) as Observation[];
     return {
       serverTimeMs: Date.parse(j.serverTime),
+      runtime: (j.runtime === 'aws-lambda' || j.runtime === 'local-emulation' ? j.runtime : null) as ApiRuntime,
       snap: {
         ground,
         stations: obs.map((o) => {

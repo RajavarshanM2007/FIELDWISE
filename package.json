@@ -10,8 +10,8 @@
     "infra"
   ],
   "scripts": {
-    "test": "npm test -w engine -w backend",
-    "typecheck": "npm run typecheck -w engine -w backend -w web",
+    "test": "npm test -w engine -w backend -w infra",
+    "typecheck": "npm run typecheck -w engine -w backend -w web -w infra",
     "spike": "tsx scripts/spike.ts",
     "validate": "tsx scripts/validate.ts",
     "dev": "npm run dev -w web",

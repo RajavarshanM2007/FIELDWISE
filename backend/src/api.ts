@@ -4,6 +4,7 @@ import type { Config } from '@fieldwise/engine';
 import { decisionPayload, evidenceFor } from './service';
 import type { GroundConfig } from './service';
 import type { Store } from './store';
+import { log, runtimeName } from './log';
 
 const headers = { 'content-type': 'application/json', 'cache-control': 'no-store' };
 const res = (statusCode: number, body: unknown): APIGatewayProxyStructuredResultV2 => ({ statusCode, headers, body: JSON.stringify(body) });
@@ -30,7 +31,7 @@ export function makeApi(store: Store, grounds: GroundConfig[], now: () => number
     try {
       const path = event.rawPath.replace(/\/+$/, '') || '/';
       if (event.requestContext.http.method !== 'GET') return res(405, { error: 'method_not_allowed' });
-      if (path === '/health') return res(200, { ok: true });
+      if (path === '/health') return res(200, { ok: true, runtime: runtimeName() });
       if (path === '/grounds') {
         const list = [];
         for (const g of grounds) {
@@ -47,12 +48,12 @@ export function makeApi(store: Store, grounds: GroundConfig[], now: () => number
         const o = parseOverrides(event.queryStringParameters);
         if ('error' in o) return res(400, { error: 'bad_request', detail: o.error });
         const p = await decisionPayload(store, g, now(), o);
-        if (m[2] === 'evidence') return res(200, { ground: p.ground, serverTime: p.serverTime, mode: p.mode, config: p.config, observations: p.observations });
-        return res(200, p);
+        if (m[2] === 'evidence') return res(200, { ground: p.ground, serverTime: p.serverTime, runtime: runtimeName(), mode: p.mode, config: p.config, observations: p.observations });
+        return res(200, { ...p, runtime: runtimeName() });
       }
       return res(404, { error: 'not_found' });
     } catch (e) {
-      console.error('api error', e); // details to CloudWatch, generic message to the client
+      log('error', 'api_error', { path: event.rawPath, error: (e as Error).message, stack: (e as Error).stack }); // details to CloudWatch, generic message to the client
       return res(500, { error: 'internal_error' });
     }
   };
