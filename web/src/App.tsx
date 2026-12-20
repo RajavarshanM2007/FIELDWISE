@@ -27,6 +27,18 @@ export default function App() {
     return MODES.some((x) => x.id === m) ? m : 'vellore-live';
   });
   const [threshold, setThreshold] = useState(60);
+  const [thresholdText, setThresholdText] = useState('60');
+  const onThresholdInput = (raw: string) => {
+    setThresholdText(raw);
+    const n = Number(raw);
+    if (raw.trim() !== '' && Number.isFinite(n) && n >= 5 && n <= 300) setThreshold(n);
+  };
+  const commitThreshold = () => {
+    const n = Number(thresholdText);
+    const v = thresholdText.trim() === '' || !Number.isFinite(n) ? threshold : Math.max(5, Math.min(300, n));
+    setThreshold(v);
+    setThresholdText(String(v));
+  };
   const cfg = useMemo(() => withConfig({ threshold }), [threshold]);
   const pick = (m: ModeId) => { setMode(m); const u = new URL(location.href); u.searchParams.set('mode', m); history.replaceState(null, '', u); };
 
@@ -42,7 +54,7 @@ export default function App() {
           <label className="flex items-center gap-3 text-xs">
             <span className="muted hidden sm:inline">Your PM2.5 line</span>
             <span className="panel2 flex items-center gap-2 px-3 py-1.5">
-              <input type="number" min={5} max={300} value={threshold} onChange={(e) => setThreshold(Math.max(5, Math.min(300, Number(e.target.value) || 60)))} className="tnum w-14 bg-transparent text-right text-base" aria-label="PM2.5 threshold in micrograms per cubic metre" />
+              <input type="number" min={5} max={300} value={thresholdText} onChange={(e) => onThresholdInput(e.target.value)} onBlur={commitThreshold} onKeyDown={(e) => { if (e.key === 'Enter') commitThreshold(); }} className="tnum w-14 bg-transparent text-right text-base" aria-label="PM2.5 threshold in micrograms per cubic metre" />
               <span className="muted">µg/m³</span>
             </span>
           </label>
